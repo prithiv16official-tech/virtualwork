@@ -1,0 +1,193 @@
+month,region,product,channel,orders,revenue,customers,sessions,conversion_rate
+2026-01,North,Electronics,Online,338,3330911.22,254,796,31.91
+2026-01,North,Accessories,Online,195,538901.92,143,393,36.39
+2026-01,North,Home Appliances,Retail,259,1610244.09,216,489,44.17
+2026-01,North,Wearables,Retail,165,755200.36,148,435,34.02
+2026-01,South,Electronics,Partner,234,1898114.96,169,478,35.36
+2026-01,South,Accessories,Retail,268,668756.3,239,592,40.37
+2026-01,South,Home Appliances,Online,367,2566506.59,289,976,29.61
+2026-01,South,Wearables,Retail,275,1553531.55,231,633,36.49
+2026-01,East,Electronics,Retail,324,3297147.6,266,708,37.57
+2026-01,East,Accessories,Online,130,340490.88,99,298,33.22
+2026-01,East,Home Appliances,Retail,132,797296.11,116,291,39.86
+2026-01,East,Wearables,Retail,222,1073483.49,182,407,44.72
+2026-01,West,Electronics,Partner,482,4380925.53,381,1261,30.21
+2026-01,West,Accessories,Retail,142,381047.83,116,327,35.47
+2026-01,West,Home Appliances,Retail,182,1339934.82,155,441,35.15
+2026-01,West,Wearables,Partner,327,1611000.25,267,632,42.25
+2026-02,North,Electronics,Partner,263,2172539.86,236,737,32.02
+2026-02,North,Accessories,Partner,234,607843.57,198,623,31.78
+2026-02,North,Home Appliances,Online,158,1184324.24,132,435,30.34
+2026-02,North,Wearables,Retail,207,1063341.29,152,402,37.81
+2026-02,South,Electronics,Partner,557,5328460.61,460,1163,39.55
+2026-02,South,Accessories,Online,300,816398.06,268,862,31.09
+2026-02,South,Home Appliances,Partner,435,2770570.41,333,748,44.52
+2026-02,South,Wearables,Partner,158,744873.9,126,307,41.04
+2026-02,East,Electronics,Partner,233,2176153.0,196,463,42.33
+2026-02,East,Accessories,Partner,202,600289.53,153,350,43.71
+2026-02,East,Home Appliances,Online,215,1595498.56,178,454,39.21
+2026-02,East,Wearables,Retail,231,1188669.44,175,472,37.08
+2026-02,West,Electronics,Retail,295,2599585.37,218,572,38.11
+2026-02,West,Accessories,Online,295,780827.5,246,541,45.47
+2026-02,West,Home Appliances,Online,148,887311.19,120,324,37.04
+2026-02,West,Wearables,Retail,348,1644506.01,271,902,30.04
+2026-03,North,Electronics,Online,450,4158670.36,380,1001,37.96
+2026-03,North,Accessories,Online,283,880346.38,216,604,35.76
+2026-03,North,Home Appliances,Retail,278,1792782.99,202,592,34.12
+2026-03,North,Wearables,Partner,370,1716890.83,284,934,30.41
+2026-03,South,Electronics,Partner,423,3559937.49,341,1153,29.58
+2026-03,South,Accessories,Retail,188,473446.69,147,366,40.16
+2026-03,South,Home Appliances,Partner,197,1330051.54,176,471,37.37
+2026-03,South,Wearables,Online,308,1730484.91,239,579,41.28
+2026-03,East,Electronics,Partner,175,1645121.03,147,326,45.09
+2026-03,East,Accessories,Partner,211,569342.05,155,515,30.1
+2026-03,East,Home Appliances,Retail,217,1595198.01,182,560,32.5
+2026-03,East,Wearables,Retail,253,1328686.95,213,527,40.42
+2026-03,West,Electronics,Retail,358,3337234.25,291,724,40.19
+2026-03,West,Accessories,Online,231,655849.01,203,492,41.26
+2026-03,West,Home Appliances,Retail,263,1874396.79,229,739,30.99
+2026-03,West,Wearables,Retail,252,1432352.14,220,731,30.1
+2026-04,North,Electronics,Partner,366,3453208.3,264,612,43.14
+2026-04,North,Accessories,Retail,256,631654.75,191,545,35.05
+2026-04,North,Home Appliances,Online,357,2516136.28,271,827,32.77
+2026-04,North,Wearables,Partner,290,1444808.66,247,735,33.61
+2026-04,South,Electronics,Partner,543,5184569.03,446,1031,43.26
+2026-04,South,Accessories,Online,332,877215.71,253,852,29.69
+2026-04,South,Home Appliances,Retail,234,1740917.87,195,614,31.76
+2026-04,South,Wearables,Online,258,1366361.82,208,506,41.11
+2026-04,East,Electronics,Online,237,2065679.05,171,508,33.66
+2026-04,East,Accessories,Partner,233,721365.24,207,682,30.35
+2026-04,East,Home Appliances,Online,263,1580426.23,233,632,36.87
+2026-04,East,Wearables,Online,204,1178833.94,178,454,39.21
+2026-04,West,Electronics,Online,434,4329284.44,337,809,41.66
+2026-04,West,Accessories,Retail,305,924549.93,270,616,43.83
+2026-04,West,Home Appliances,Retail,188,1330909.57,147,368,39.95
+2026-04,West,Wearables,Retail,265,1319313.99,231,546,42.31
+2026-05,North,Electronics,Retail,475,4425397.59,367,992,37.0
+2026-05,North,Accessories,Online,254,730234.05,186,410,45.37
+2026-05,North,Home Appliances,Partner,180,1268053.4,152,479,31.73
+2026-05,North,Wearables,Partner,365,1682819.99,300,817,36.72
+2026-05,South,Electronics,Retail,356,3140119.75,266,898,29.62
+2026-05,South,Accessories,Partner,179,544552.35,136,305,44.59
+2026-05,South,Home Appliances,Online,236,1619082.37,183,584,31.34
+2026-05,South,Wearables,Partner,262,1226818.57,191,541,35.3
+2026-05,East,Electronics,Retail,302,2870040.46,256,862,29.7
+2026-05,East,Accessories,Retail,220,548151.42,174,473,36.79
+2026-05,East,Home Appliances,Partner,322,2058676.21,242,555,43.6
+2026-05,East,Wearables,Partner,240,1304459.49,175,577,30.33
+2026-05,West,Electronics,Online,242,2087359.02,178,430,41.4
+2026-05,West,Accessories,Online,211,610405.66,171,511,33.46
+2026-05,West,Home Appliances,Partner,174,1248523.8,126,362,34.81
+2026-05,West,Wearables,Partner,362,1710799.5,282,651,43.32
+2026-06,North,Electronics,Retail,338,3374881.66,286,791,36.16
+2026-06,North,Accessories,Retail,304,849487.22,244,587,41.57
+2026-06,North,Home Appliances,Retail,271,1797911.49,225,666,33.78
+2026-06,North,Wearables,Online,319,1608881.78,265,742,35.71
+2026-06,South,Electronics,Retail,319,3064375.25,265,883,30.01
+2026-06,South,Accessories,Retail,325,928733.39,289,835,34.61
+2026-06,South,Home Appliances,Online,366,2574387.77,293,836,35.05
+2026-06,South,Wearables,Online,155,783967.69,138,453,30.46
+2026-06,East,Electronics,Retail,348,2982294.85,274,615,44.55
+2026-06,East,Accessories,Retail,122,328200.06,102,271,37.64
+2026-06,East,Home Appliances,Retail,220,1438777.85,168,469,35.82
+2026-06,East,Wearables,Online,213,1141876.1,187,576,32.47
+2026-06,West,Electronics,Online,423,3590333.69,361,1143,31.58
+2026-06,West,Accessories,Partner,190,520843.02,149,466,31.97
+2026-06,West,Home Appliances,Partner,358,2470545.99,273,823,33.17
+2026-06,West,Wearables,Online,340,1656928.36,267,758,35.22
+2026-07,North,Electronics,Online,313,2739744.86,230,520,44.23
+2026-07,North,Accessories,Partner,232,585879.96,180,601,29.95
+2026-07,North,Home Appliances,Partner,272,1664618.28,200,584,34.25
+2026-07,North,Wearables,Online,339,1869572.6,292,919,31.77
+2026-07,South,Electronics,Online,481,4419274.1,351,1003,35.0
+2026-07,South,Accessories,Online,261,798800.21,204,477,42.77
+2026-07,South,Home Appliances,Retail,245,1800731.64,214,686,31.2
+2026-07,South,Wearables,Retail,285,1383325.98,225,735,30.61
+2026-07,East,Electronics,Online,166,1532084.41,126,365,34.52
+2026-07,East,Accessories,Online,139,424728.66,106,348,30.46
+2026-07,East,Home Appliances,Retail,252,1652000.16,213,591,36.04
+2026-07,East,Wearables,Partner,250,1276357.27,220,513,42.88
+2026-07,West,Electronics,Online,419,3402727.85,337,764,44.11
+2026-07,West,Accessories,Retail,205,594555.21,175,507,34.52
+2026-07,West,Home Appliances,Online,346,2340216.22,254,719,35.33
+2026-07,West,Wearables,Partner,249,1388681.05,223,639,34.9
+2026-08,North,Electronics,Partner,389,3186621.45,344,1136,30.28
+2026-08,North,Accessories,Retail,223,694727.8,181,534,33.9
+2026-08,North,Home Appliances,Partner,296,1990840.06,246,713,34.5
+2026-08,North,Wearables,Retail,299,1709752.99,266,603,44.11
+2026-08,South,Electronics,Retail,496,4132531.83,387,930,41.61
+2026-08,South,Accessories,Online,228,615931.21,188,431,43.62
+2026-08,South,Home Appliances,Online,413,3136113.82,349,992,35.18
+2026-08,South,Wearables,Partner,346,1843582.04,265,625,42.4
+2026-08,East,Electronics,Retail,313,3190458.52,266,781,34.06
+2026-08,East,Accessories,Partner,95,293625.39,83,187,44.39
+2026-08,East,Home Appliances,Partner,150,1087957.04,120,405,29.63
+2026-08,East,Wearables,Online,173,953484.95,136,434,31.34
+2026-08,West,Electronics,Online,445,3665124.18,323,762,42.39
+2026-08,West,Accessories,Retail,141,429358.17,122,414,29.47
+2026-08,West,Home Appliances,Retail,137,943993.64,117,390,30.0
+2026-08,West,Wearables,Partner,192,937860.56,153,360,42.5
+2026-09,North,Electronics,Retail,409,3858683.34,311,934,33.3
+2026-09,North,Accessories,Retail,173,457506.79,125,349,35.82
+2026-09,North,Home Appliances,Online,260,1908607.55,201,639,31.46
+2026-09,North,Wearables,Partner,324,1837100.64,256,604,42.38
+2026-09,South,Electronics,Partner,404,3944390.6,335,1020,32.84
+2026-09,South,Accessories,Retail,193,493238.83,139,364,38.19
+2026-09,South,Home Appliances,Online,237,1569921.72,189,620,30.48
+2026-09,South,Wearables,Retail,290,1490233.51,256,654,39.14
+2026-09,East,Electronics,Online,208,2004369.8,179,492,36.38
+2026-09,East,Accessories,Retail,135,402396.22,98,220,44.55
+2026-09,East,Home Appliances,Partner,163,1067809.53,123,356,34.55
+2026-09,East,Wearables,Partner,192,1007328.91,154,446,34.53
+2026-09,West,Electronics,Online,319,3074027.55,240,728,32.97
+2026-09,West,Accessories,Online,242,738473.03,196,660,29.7
+2026-09,West,Home Appliances,Retail,252,1600029.06,218,569,38.31
+2026-09,West,Wearables,Retail,167,770820.6,136,386,35.23
+2026-10,North,Electronics,Online,234,2082672.04,189,572,33.04
+2026-10,North,Accessories,Retail,120,360144.45,99,227,43.61
+2026-10,North,Home Appliances,Online,246,1841768.48,179,453,39.51
+2026-10,North,Wearables,Partner,125,688728.51,94,230,40.87
+2026-10,South,Electronics,Retail,264,2419778.26,219,578,37.89
+2026-10,South,Accessories,Partner,196,491155.11,146,344,42.44
+2026-10,South,Home Appliances,Retail,266,1958325.83,227,507,44.77
+2026-10,South,Wearables,Online,162,848994.43,123,310,39.68
+2026-10,East,Electronics,Retail,179,1457116.78,139,341,40.76
+2026-10,East,Accessories,Retail,168,427472.67,147,428,34.35
+2026-10,East,Home Appliances,Retail,174,1225460.92,140,406,34.48
+2026-10,East,Wearables,Retail,126,664279.86,104,299,34.78
+2026-10,West,Electronics,Partner,381,3368452.47,336,984,34.15
+2026-10,West,Accessories,Online,231,646527.99,180,597,30.15
+2026-10,West,Home Appliances,Retail,277,1759432.85,217,604,35.93
+2026-10,West,Wearables,Online,177,829366.02,153,346,44.22
+2026-11,North,Electronics,Partner,352,3257450.64,279,942,29.62
+2026-11,North,Accessories,Retail,105,286792.69,93,301,30.9
+2026-11,North,Home Appliances,Online,260,1665273.33,195,585,33.33
+2026-11,North,Wearables,Online,298,1570710.35,245,621,39.45
+2026-11,South,Electronics,Online,287,2936965.97,243,592,41.05
+2026-11,South,Accessories,Online,224,569222.16,185,471,39.28
+2026-11,South,Home Appliances,Online,286,1783473.11,230,652,35.28
+2026-11,South,Wearables,Retail,258,1288989.19,192,437,43.94
+2026-11,East,Electronics,Online,164,1575635.57,120,283,42.4
+2026-11,East,Accessories,Partner,97,246614.72,78,228,34.21
+2026-11,East,Home Appliances,Retail,200,1231626.64,174,538,32.34
+2026-11,East,Wearables,Partner,163,935669.99,146,357,40.9
+2026-11,West,Electronics,Online,212,2150019.27,180,406,44.33
+2026-11,West,Accessories,Partner,150,453056.44,128,404,31.68
+2026-11,West,Home Appliances,Retail,344,2163145.25,262,775,33.81
+2026-11,West,Wearables,Partner,230,1143241.07,189,570,33.16
+2026-12,North,Electronics,Partner,326,2910623.62,261,668,39.07
+2026-12,North,Accessories,Partner,155,434283.36,118,386,30.57
+2026-12,North,Home Appliances,Partner,351,2411748.47,309,911,33.92
+2026-12,North,Wearables,Partner,311,1787911.16,259,673,38.48
+2026-12,South,Electronics,Online,357,3379048.07,291,952,30.57
+2026-12,South,Accessories,Online,143,424654.93,121,379,31.93
+2026-12,South,Home Appliances,Online,376,2599686.55,322,1047,30.75
+2026-12,South,Wearables,Partner,250,1400232.28,184,591,31.13
+2026-12,East,Electronics,Online,341,3167212.19,275,739,37.21
+2026-12,East,Accessories,Retail,178,440051.68,147,423,34.75
+2026-12,East,Home Appliances,Retail,159,1106896.93,138,462,29.87
+2026-12,East,Wearables,Retail,213,1081243.93,171,570,30.0
+2026-12,West,Electronics,Partner,360,3025140.68,265,664,39.91
+2026-12,West,Accessories,Online,256,648367.85,226,711,31.79
+2026-12,West,Home Appliances,Online,208,1465782.51,178,471,37.79
+2026-12,West,Wearables,Partner,163,895698.43,144,476,30.25

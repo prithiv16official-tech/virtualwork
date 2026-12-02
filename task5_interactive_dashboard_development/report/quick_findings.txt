@@ -1,0 +1,23 @@
+# Quick Findings — Task 5
+
+This project uses a synthetic sales dataset created for dashboard-development practice.
+
+## KPI snapshot
+- Total revenue: ₹32.17 Cr
+- Total orders: 50,395
+- Total customers: 40,670
+- Overall conversion rate: 35.76%
+- Best region by revenue: South
+- Best product by revenue: Electronics
+- Highest-revenue month: 2026-04
+
+## Dashboard purpose
+The dashboard is designed to let a decision-maker quickly monitor performance and then drill into region, product and channel results using filters.
+
+## Actionable interpretation
+1. Prioritize the highest-revenue region and product combination for growth experiments.
+2. Compare channel performance before reallocating sales or marketing effort.
+3. Investigate low-performing months and segments for operational or demand-related causes.
+4. Use the dashboard filters to compare performance rather than relying only on overall totals.
+
+**Important:** all figures are synthetic and are intended for portfolio/demo use, not real business decisions.
