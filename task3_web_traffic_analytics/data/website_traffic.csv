@@ -1,0 +1,1001 @@
+session_id,source,journey,pages_in_journey,page_views,engagement_seconds,converted,exit_page
+1,Social,Home > Product Details > Cart,3,3,223,False,Cart
+2,Organic Search,Product Details,1,2,145,False,Product Details
+3,Organic Search,Home > Cart > Checkout > Confirmation,4,5,285,True,Confirmation
+4,Paid Search,Home > Products,2,2,221,False,Products
+5,Referral,Home > Products > Checkout > Confirmation,4,4,274,True,Confirmation
+6,Organic Search,Home > Products > Product Details > Checkout,4,4,344,False,Checkout
+7,Direct,Product Details,1,1,122,False,Product Details
+8,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,308,False,Checkout
+9,Organic Search,Home > Products > Product Details > Cart,4,4,262,False,Cart
+10,Social,Products,1,1,169,False,Products
+11,Organic Search,Home > Product Details > Cart > Checkout > Confirmation,5,5,346,True,Confirmation
+12,Organic Search,Home > Products > Confirmation,3,3,312,True,Confirmation
+13,Organic Search,Home > Products > Product Details,3,4,188,False,Product Details
+14,Direct,Product Details,1,1,257,False,Product Details
+15,Paid Search,Products,1,1,156,False,Products
+16,Direct,Product Details,1,1,120,False,Product Details
+17,Organic Search,Home > Products > Checkout,3,3,215,False,Checkout
+18,Paid Search,Home > Products,2,2,179,False,Products
+19,Organic Search,Home > Products > Product Details > Cart,4,4,186,False,Cart
+20,Referral,Home > Products,2,2,164,False,Products
+21,Organic Search,Home,1,1,80,False,Home
+22,Social,Home > Product Details > Cart > Confirmation,4,4,317,True,Confirmation
+23,Paid Search,Home > Product Details,2,4,198,False,Product Details
+24,Direct,Home > Product Details > Checkout > Confirmation,4,4,226,True,Confirmation
+25,Direct,Home > Product Details > Cart,3,3,127,False,Cart
+26,Organic Search,Home > Cart,2,2,281,False,Cart
+27,Organic Search,Home,1,1,117,False,Home
+28,Social,Home > Products > Product Details,3,3,378,False,Product Details
+29,Direct,Home,1,1,174,False,Home
+30,Referral,Home,1,1,134,False,Home
+31,Referral,Home > Products > Product Details,3,3,319,False,Product Details
+32,Organic Search,Home > Products,2,2,250,False,Products
+33,Referral,Home > Product Details > Checkout,3,4,267,False,Checkout
+34,Organic Search,Home > Products > Product Details,3,3,195,False,Product Details
+35,Social,Home > Product Details > Checkout,3,3,287,False,Checkout
+36,Direct,Product Details,1,1,229,False,Product Details
+37,Organic Search,Home > Products > Product Details > Confirmation,4,4,253,True,Confirmation
+38,Organic Search,Home > Products > Product Details > Checkout,4,4,308,False,Checkout
+39,Paid Search,Home > Product Details > Confirmation,3,3,198,True,Confirmation
+40,Direct,Home > Products > Product Details > Cart,4,6,184,False,Cart
+41,Referral,Home,1,1,160,False,Home
+42,Organic Search,Home,1,2,38,False,Home
+43,Organic Search,Home > Products,2,2,182,False,Products
+44,Direct,Home > Products > Cart > Confirmation,4,6,306,True,Confirmation
+45,Direct,Home,1,3,118,False,Home
+46,Direct,Home > Products > Product Details > Cart,4,4,320,False,Cart
+47,Paid Search,Home > Products,2,2,245,False,Products
+48,Direct,Home,1,1,254,False,Home
+49,Direct,Home > Products > Product Details,3,3,161,False,Product Details
+50,Organic Search,Home > Checkout > Confirmation,3,4,247,True,Confirmation
+51,Direct,Home,1,2,199,False,Home
+52,Organic Search,Home > Product Details > Cart > Confirmation,4,6,232,True,Confirmation
+53,Social,Home > Products,2,2,204,False,Products
+54,Organic Search,Home > Product Details > Confirmation,3,3,199,True,Confirmation
+55,Social,Home > Products > Product Details,3,3,259,False,Product Details
+56,Direct,Home > Products > Product Details,3,3,215,False,Product Details
+57,Organic Search,Home > Products > Cart,3,3,207,False,Cart
+58,Referral,Home > Products,2,2,143,False,Products
+59,Organic Search,Home,1,1,98,False,Home
+60,Paid Search,Home > Products,2,2,127,False,Products
+61,Social,Home > Products > Product Details,3,3,133,False,Product Details
+62,Social,Products,1,2,113,False,Products
+63,Paid Search,Home > Products > Product Details > Cart,4,5,286,False,Cart
+64,Social,Home > Products > Product Details > Confirmation,4,4,227,True,Confirmation
+65,Organic Search,Home > Products > Product Details > Checkout,4,4,155,False,Checkout
+66,Organic Search,Home > Products > Product Details > Cart,4,4,271,False,Cart
+67,Organic Search,Home > Product Details > Checkout,3,3,214,False,Checkout
+68,Organic Search,Home > Products,2,2,185,False,Products
+69,Organic Search,Home > Products > Product Details > Checkout,4,4,276,False,Checkout
+70,Organic Search,Home > Products,2,2,230,False,Products
+71,Paid Search,Products,1,1,124,False,Products
+72,Direct,Home,1,1,136,False,Home
+73,Organic Search,Home,1,1,183,False,Home
+74,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,243,False,Checkout
+75,Organic Search,Products,1,1,86,False,Products
+76,Organic Search,Product Details,1,1,203,False,Product Details
+77,Direct,Home > Products > Checkout,3,4,224,False,Checkout
+78,Direct,Home > Product Details > Checkout,3,3,292,False,Checkout
+79,Organic Search,Home,1,1,243,False,Home
+80,Referral,Home > Products > Product Details,3,3,221,False,Product Details
+81,Paid Search,Home > Products > Checkout,3,3,182,False,Checkout
+82,Organic Search,Home > Product Details > Checkout,3,3,177,False,Checkout
+83,Organic Search,Home > Product Details > Confirmation,3,4,212,True,Confirmation
+84,Direct,Home > Products > Cart,3,3,197,False,Cart
+85,Referral,Home > Products > Product Details > Confirmation,4,5,328,True,Confirmation
+86,Social,Home > Products > Confirmation,3,3,325,True,Confirmation
+87,Paid Search,Home > Products,2,2,147,False,Products
+88,Paid Search,Home > Products > Product Details,3,5,117,False,Product Details
+89,Organic Search,Home,1,1,115,False,Home
+90,Organic Search,Home > Product Details > Cart,3,4,218,False,Cart
+91,Referral,Home > Cart > Checkout > Confirmation,4,5,124,True,Confirmation
+92,Direct,Home > Products > Product Details,3,3,250,False,Product Details
+93,Organic Search,Products,1,2,151,False,Products
+94,Organic Search,Home > Products > Product Details,3,3,253,False,Product Details
+95,Organic Search,Home > Checkout,2,2,208,False,Checkout
+96,Organic Search,Home,1,1,143,False,Home
+97,Organic Search,Home > Products > Product Details > Cart > Checkout,5,6,138,False,Checkout
+98,Social,Home > Products > Cart,3,4,347,False,Cart
+99,Social,Home > Product Details,2,2,145,False,Product Details
+100,Organic Search,Home > Products,2,2,163,False,Products
+101,Direct,Home > Products > Product Details > Confirmation,4,5,280,True,Confirmation
+102,Paid Search,Home > Products > Product Details,3,3,243,False,Product Details
+103,Direct,Home > Products > Product Details > Cart > Checkout,5,5,318,False,Checkout
+104,Direct,Home > Products > Product Details > Cart,4,4,205,False,Cart
+105,Organic Search,Home,1,1,127,False,Home
+106,Organic Search,Home > Products > Cart,3,3,223,False,Cart
+107,Direct,Home > Product Details > Cart > Checkout,4,5,214,False,Checkout
+108,Paid Search,Home > Product Details > Confirmation,3,3,304,True,Confirmation
+109,Organic Search,Home > Products,2,2,182,False,Products
+110,Social,Home > Products > Cart > Checkout,4,4,274,False,Checkout
+111,Direct,Home > Product Details > Cart > Confirmation,4,4,239,True,Confirmation
+112,Referral,Home > Products,2,2,253,False,Products
+113,Social,Home > Products > Product Details > Cart > Checkout,5,6,338,False,Checkout
+114,Referral,Home > Products > Product Details,3,3,228,False,Product Details
+115,Organic Search,Products,1,1,245,False,Products
+116,Organic Search,Home > Product Details > Checkout > Confirmation,4,5,265,True,Confirmation
+117,Direct,Products,1,1,174,False,Products
+118,Organic Search,Home > Products > Cart > Confirmation,4,6,262,True,Confirmation
+119,Referral,Home > Products,2,2,321,False,Products
+120,Organic Search,Home,1,1,106,False,Home
+121,Organic Search,Home > Products > Product Details,3,3,206,False,Product Details
+122,Organic Search,Home > Products > Product Details > Checkout > Confirmation,5,5,232,True,Confirmation
+123,Organic Search,Home,1,1,108,False,Home
+124,Organic Search,Home,1,1,24,False,Home
+125,Referral,Home > Product Details > Checkout > Confirmation,4,4,230,True,Confirmation
+126,Social,Home > Product Details,2,2,142,False,Product Details
+127,Organic Search,Home > Products,2,3,189,False,Products
+128,Paid Search,Home > Products > Product Details,3,3,189,False,Product Details
+129,Organic Search,Home,1,2,141,False,Home
+130,Paid Search,Home > Products > Product Details,3,3,225,False,Product Details
+131,Social,Home,1,1,161,False,Home
+132,Referral,Home > Products,2,4,232,False,Products
+133,Referral,Home > Products,2,4,172,False,Products
+134,Direct,Home > Products > Product Details,3,4,255,False,Product Details
+135,Organic Search,Home > Products > Product Details,3,3,236,False,Product Details
+136,Direct,Home > Products,2,4,208,False,Products
+137,Organic Search,Home > Product Details > Cart,3,5,167,False,Cart
+138,Organic Search,Home,1,1,253,False,Home
+139,Direct,Home > Products > Product Details > Cart > Checkout,5,5,279,False,Checkout
+140,Paid Search,Home,1,2,146,False,Home
+141,Direct,Home > Checkout > Confirmation,3,3,127,True,Confirmation
+142,Organic Search,Home,1,3,45,False,Home
+143,Organic Search,Home,1,1,116,False,Home
+144,Referral,Home > Products > Product Details,3,3,299,False,Product Details
+145,Organic Search,Home > Product Details > Checkout,3,3,233,False,Checkout
+146,Direct,Home > Product Details,2,2,199,False,Product Details
+147,Direct,Home > Products > Product Details > Cart > Checkout,5,5,292,False,Checkout
+148,Paid Search,Home > Product Details > Cart,3,3,304,False,Cart
+149,Referral,Home > Products > Product Details,3,3,278,False,Product Details
+150,Social,Home > Products > Product Details,3,3,213,False,Product Details
+151,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,342,False,Checkout
+152,Organic Search,Home > Products > Product Details,3,3,204,False,Product Details
+153,Social,Home > Product Details > Checkout > Confirmation,4,4,250,True,Confirmation
+154,Organic Search,Home > Products > Product Details > Cart,4,5,169,False,Cart
+155,Paid Search,Home > Products,2,2,162,False,Products
+156,Organic Search,Home,1,1,258,False,Home
+157,Social,Home > Checkout > Confirmation,3,4,299,True,Confirmation
+158,Organic Search,Home > Products > Product Details,3,3,148,False,Product Details
+159,Organic Search,Home > Product Details,2,2,134,False,Product Details
+160,Paid Search,Home > Products,2,2,106,False,Products
+161,Organic Search,Home,1,1,58,False,Home
+162,Organic Search,Home > Products,2,2,210,False,Products
+163,Paid Search,Home > Cart,2,2,260,False,Cart
+164,Social,Home > Product Details > Cart > Checkout > Confirmation,5,5,329,True,Confirmation
+165,Referral,Home > Products > Product Details,3,4,286,False,Product Details
+166,Organic Search,Home,1,2,207,False,Home
+167,Direct,Products,1,1,65,False,Products
+168,Direct,Home > Products > Checkout,3,3,210,False,Checkout
+169,Social,Home > Checkout,2,2,251,False,Checkout
+170,Organic Search,Home > Products > Cart,3,3,211,False,Cart
+171,Direct,Home > Product Details > Cart,3,3,188,False,Cart
+172,Referral,Home,1,1,118,False,Home
+173,Direct,Home > Products > Product Details > Cart,4,4,134,False,Cart
+174,Direct,Home > Products > Product Details,3,5,217,False,Product Details
+175,Referral,Home,1,1,210,False,Home
+176,Referral,Home > Product Details > Confirmation,3,3,195,True,Confirmation
+177,Direct,Home > Product Details,2,3,222,False,Product Details
+178,Organic Search,Home > Products > Product Details > Confirmation,4,4,322,True,Confirmation
+179,Direct,Product Details,1,1,90,False,Product Details
+180,Organic Search,Home > Products,2,2,114,False,Products
+181,Direct,Home > Products > Product Details > Confirmation,4,5,127,True,Confirmation
+182,Direct,Products,1,2,131,False,Products
+183,Organic Search,Home > Products > Cart,3,4,201,False,Cart
+184,Organic Search,Home > Products > Confirmation,3,3,223,True,Confirmation
+185,Direct,Home > Product Details,2,3,221,False,Product Details
+186,Organic Search,Home > Confirmation,2,2,208,True,Confirmation
+187,Direct,Home > Products > Product Details,3,3,141,False,Product Details
+188,Organic Search,Home > Products > Product Details > Cart,4,4,298,False,Cart
+189,Direct,Products,1,2,204,False,Products
+190,Organic Search,Home > Product Details,2,4,120,False,Product Details
+191,Direct,Home > Products,2,2,191,False,Products
+192,Direct,Home > Checkout > Confirmation,3,3,105,True,Confirmation
+193,Organic Search,Home > Products > Product Details,3,4,216,False,Product Details
+194,Paid Search,Home,1,1,213,False,Home
+195,Organic Search,Home > Products > Product Details,3,3,220,False,Product Details
+196,Paid Search,Home > Products > Product Details > Cart,4,5,187,False,Cart
+197,Organic Search,Home > Products > Product Details > Checkout,4,4,241,False,Checkout
+198,Social,Home > Products,2,3,197,False,Products
+199,Direct,Home > Products > Product Details > Checkout > Confirmation,5,5,259,True,Confirmation
+200,Organic Search,Home,1,1,74,False,Home
+201,Organic Search,Home,1,1,104,False,Home
+202,Direct,Home > Products,2,2,190,False,Products
+203,Social,Home > Cart > Checkout,3,5,146,False,Checkout
+204,Organic Search,Home > Product Details > Cart,3,3,232,False,Cart
+205,Organic Search,Home > Product Details > Checkout,3,3,143,False,Checkout
+206,Referral,Home > Products,2,2,226,False,Products
+207,Organic Search,Home > Products > Product Details > Cart,4,4,207,False,Cart
+208,Organic Search,Home > Products > Product Details > Cart > Checkout,5,6,302,False,Checkout
+209,Paid Search,Home > Products > Product Details,3,3,207,False,Product Details
+210,Direct,Home,1,1,151,False,Home
+211,Organic Search,Home > Products,2,3,242,False,Products
+212,Direct,Home > Products,2,3,191,False,Products
+213,Organic Search,Product Details,1,2,132,False,Product Details
+214,Direct,Home > Products > Product Details > Cart > Checkout,5,5,326,False,Checkout
+215,Referral,Home > Product Details,2,2,184,False,Product Details
+216,Organic Search,Home > Products > Cart,3,3,180,False,Cart
+217,Direct,Home > Product Details,2,2,146,False,Product Details
+218,Direct,Home > Products > Product Details > Cart,4,4,274,False,Cart
+219,Organic Search,Home > Products > Product Details,3,3,295,False,Product Details
+220,Paid Search,Home,1,1,131,False,Home
+221,Referral,Home > Products,2,3,83,False,Products
+222,Social,Products,1,1,150,False,Products
+223,Organic Search,Home > Products,2,4,219,False,Products
+224,Direct,Home > Product Details > Cart,3,3,321,False,Cart
+225,Organic Search,Home > Products > Product Details,3,4,180,False,Product Details
+226,Organic Search,Home > Products > Checkout,3,3,311,False,Checkout
+227,Organic Search,Home > Product Details > Cart,3,3,275,False,Cart
+228,Organic Search,Home > Products > Product Details,3,3,93,False,Product Details
+229,Organic Search,Home > Products > Product Details,3,3,213,False,Product Details
+230,Organic Search,Home > Product Details,2,2,235,False,Product Details
+231,Paid Search,Home > Products,2,2,201,False,Products
+232,Social,Home > Products > Product Details > Cart > Checkout,5,6,276,False,Checkout
+233,Organic Search,Home > Product Details > Cart > Checkout,4,4,238,False,Checkout
+234,Social,Home > Products > Cart,3,3,227,False,Cart
+235,Social,Home > Products,2,2,186,False,Products
+236,Organic Search,Home > Products > Product Details > Confirmation,4,4,260,True,Confirmation
+237,Social,Home > Products > Product Details > Cart,4,4,251,False,Cart
+238,Paid Search,Home > Products,2,3,196,False,Products
+239,Organic Search,Home > Products > Product Details,3,3,250,False,Product Details
+240,Organic Search,Home > Products,2,3,273,False,Products
+241,Social,Home,1,1,119,False,Home
+242,Paid Search,Home > Products > Product Details,3,3,240,False,Product Details
+243,Direct,Home,1,1,109,False,Home
+244,Direct,Products,1,1,234,False,Products
+245,Social,Home > Products > Product Details > Cart,4,4,246,False,Cart
+246,Organic Search,Home,1,1,91,False,Home
+247,Social,Home > Products > Product Details > Checkout,4,4,265,False,Checkout
+248,Direct,Home > Product Details,2,2,156,False,Product Details
+249,Paid Search,Products,1,2,78,False,Products
+250,Organic Search,Home > Products,2,2,160,False,Products
+251,Referral,Home,1,2,99,False,Home
+252,Organic Search,Home,1,3,147,False,Home
+253,Organic Search,Home > Products,2,2,253,False,Products
+254,Organic Search,Home > Products > Product Details,3,3,207,False,Product Details
+255,Organic Search,Home > Product Details > Cart,3,3,129,False,Cart
+256,Referral,Product Details,1,1,127,False,Product Details
+257,Organic Search,Home > Products > Confirmation,3,3,176,True,Confirmation
+258,Organic Search,Home,1,1,259,False,Home
+259,Direct,Home > Cart,2,3,232,False,Cart
+260,Referral,Home > Cart,2,2,210,False,Cart
+261,Organic Search,Home > Products,2,2,132,False,Products
+262,Referral,Home > Products,2,3,263,False,Products
+263,Direct,Home > Product Details > Confirmation,3,3,239,True,Confirmation
+264,Organic Search,Home > Product Details,2,2,175,False,Product Details
+265,Direct,Home > Products > Product Details,3,4,275,False,Product Details
+266,Social,Home > Cart,2,2,266,False,Cart
+267,Organic Search,Home > Product Details,2,2,252,False,Product Details
+268,Organic Search,Home > Products > Product Details > Cart,4,4,253,False,Cart
+269,Organic Search,Home > Product Details > Cart,3,5,222,False,Cart
+270,Organic Search,Home > Products > Cart,3,3,200,False,Cart
+271,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,286,False,Checkout
+272,Social,Home > Products > Cart,3,3,142,False,Cart
+273,Direct,Home,1,1,224,False,Home
+274,Social,Home > Products > Cart,3,3,235,False,Cart
+275,Referral,Home > Products > Checkout,3,3,216,False,Checkout
+276,Organic Search,Home,1,1,115,False,Home
+277,Paid Search,Home > Product Details,2,2,184,False,Product Details
+278,Social,Home > Product Details > Cart > Confirmation,4,5,318,True,Confirmation
+279,Organic Search,Home > Products,2,2,192,False,Products
+280,Direct,Home > Products > Product Details > Cart,4,4,310,False,Cart
+281,Referral,Home > Products > Product Details > Cart,4,4,252,False,Cart
+282,Organic Search,Home,1,1,206,False,Home
+283,Social,Home > Products,2,2,157,False,Products
+284,Social,Home > Products > Product Details,3,3,272,False,Product Details
+285,Paid Search,Home,1,1,127,False,Home
+286,Direct,Home,1,2,164,False,Home
+287,Organic Search,Home,1,1,201,False,Home
+288,Direct,Home > Products > Cart,3,3,284,False,Cart
+289,Paid Search,Home > Products > Product Details,3,4,302,False,Product Details
+290,Organic Search,Home > Product Details > Cart > Confirmation,4,4,296,True,Confirmation
+291,Organic Search,Home > Products > Product Details > Cart,4,4,224,False,Cart
+292,Organic Search,Home,1,2,197,False,Home
+293,Paid Search,Home > Products > Cart > Confirmation,4,4,285,True,Confirmation
+294,Organic Search,Home > Cart > Confirmation,3,3,268,True,Confirmation
+295,Direct,Home > Products,2,2,215,False,Products
+296,Social,Home > Products > Product Details > Cart > Confirmation,5,5,350,True,Confirmation
+297,Organic Search,Home > Cart > Checkout,3,3,206,False,Checkout
+298,Paid Search,Home,1,1,106,False,Home
+299,Organic Search,Home > Products > Confirmation,3,3,288,True,Confirmation
+300,Organic Search,Home > Products,2,3,196,False,Products
+301,Direct,Home > Product Details,2,2,297,False,Product Details
+302,Organic Search,Home > Products > Checkout,3,3,180,False,Checkout
+303,Referral,Home > Product Details,2,2,264,False,Product Details
+304,Organic Search,Home > Products,2,2,143,False,Products
+305,Social,Home > Products,2,2,160,False,Products
+306,Direct,Home > Products,2,2,154,False,Products
+307,Direct,Home,1,1,138,False,Home
+308,Organic Search,Home > Products,2,2,205,False,Products
+309,Paid Search,Home > Products,2,2,158,False,Products
+310,Organic Search,Home > Products,2,2,181,False,Products
+311,Paid Search,Home > Product Details > Cart,3,4,233,False,Cart
+312,Organic Search,Home > Products,2,3,228,False,Products
+313,Organic Search,Home,1,2,119,False,Home
+314,Organic Search,Home,1,1,248,False,Home
+315,Paid Search,Home > Products > Checkout,3,3,220,False,Checkout
+316,Paid Search,Home > Products,2,2,201,False,Products
+317,Organic Search,Home,1,2,161,False,Home
+318,Social,Home,1,1,86,False,Home
+319,Social,Home > Products > Product Details > Checkout,4,4,240,False,Checkout
+320,Referral,Home > Products > Product Details > Confirmation,4,4,228,True,Confirmation
+321,Organic Search,Home > Products > Product Details,3,4,188,False,Product Details
+322,Direct,Home > Products > Product Details > Cart > Checkout,5,7,342,False,Checkout
+323,Direct,Home > Products,2,2,223,False,Products
+324,Social,Home,1,3,141,False,Home
+325,Direct,Home > Products > Product Details,3,3,247,False,Product Details
+326,Organic Search,Home,1,1,203,False,Home
+327,Social,Home > Products > Product Details,3,4,238,False,Product Details
+328,Organic Search,Home > Product Details,2,3,126,False,Product Details
+329,Paid Search,Product Details,1,1,162,False,Product Details
+330,Social,Home > Products > Cart > Confirmation,4,4,315,True,Confirmation
+331,Organic Search,Home > Products,2,3,274,False,Products
+332,Organic Search,Home,1,1,127,False,Home
+333,Organic Search,Home > Products,2,2,257,False,Products
+334,Direct,Home > Products > Product Details,3,3,254,False,Product Details
+335,Referral,Home > Products,2,3,239,False,Products
+336,Paid Search,Home > Products > Product Details,3,3,231,False,Product Details
+337,Paid Search,Home,1,2,190,False,Home
+338,Direct,Home,1,1,126,False,Home
+339,Direct,Home,1,1,191,False,Home
+340,Direct,Home > Products > Product Details,3,3,179,False,Product Details
+341,Paid Search,Home > Products,2,2,197,False,Products
+342,Organic Search,Home > Product Details,2,2,104,False,Product Details
+343,Organic Search,Home,1,2,251,False,Home
+344,Organic Search,Home > Checkout,2,2,142,False,Checkout
+345,Direct,Home > Products > Product Details,3,3,184,False,Product Details
+346,Referral,Home > Products > Product Details,3,3,138,False,Product Details
+347,Referral,Home > Products > Confirmation,3,3,231,True,Confirmation
+348,Organic Search,Home > Products > Product Details,3,3,327,False,Product Details
+349,Paid Search,Home > Checkout,2,3,170,False,Checkout
+350,Organic Search,Home > Products,2,2,156,False,Products
+351,Direct,Home > Products,2,2,173,False,Products
+352,Referral,Home > Products,2,2,264,False,Products
+353,Organic Search,Home > Products > Cart,3,3,286,False,Cart
+354,Referral,Home > Checkout,2,2,190,False,Checkout
+355,Organic Search,Home,1,1,180,False,Home
+356,Social,Home > Product Details > Cart > Confirmation,4,5,204,True,Confirmation
+357,Organic Search,Home,1,1,144,False,Home
+358,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,227,False,Checkout
+359,Referral,Home > Products > Product Details,3,3,205,False,Product Details
+360,Referral,Product Details,1,1,205,False,Product Details
+361,Organic Search,Home > Products > Cart,3,4,246,False,Cart
+362,Organic Search,Home,1,1,82,False,Home
+363,Organic Search,Home > Products,2,3,204,False,Products
+364,Social,Home > Products,2,2,129,False,Products
+365,Organic Search,Home > Product Details > Cart > Checkout,4,4,238,False,Checkout
+366,Direct,Home,1,1,228,False,Home
+367,Social,Home > Products > Product Details,3,3,271,False,Product Details
+368,Organic Search,Home > Products,2,3,297,False,Products
+369,Referral,Home > Checkout,2,2,115,False,Checkout
+370,Referral,Home > Product Details,2,2,104,False,Product Details
+371,Organic Search,Home > Products > Product Details > Checkout > Confirmation,5,5,319,True,Confirmation
+372,Organic Search,Home > Products > Cart > Checkout,4,5,174,False,Checkout
+373,Direct,Home > Products,2,2,294,False,Products
+374,Organic Search,Home > Products > Product Details,3,4,238,False,Product Details
+375,Social,Home > Products > Product Details,3,3,180,False,Product Details
+376,Direct,Home > Product Details > Cart > Confirmation,4,4,249,True,Confirmation
+377,Direct,Home > Products > Cart,3,3,176,False,Cart
+378,Organic Search,Home > Products,2,2,262,False,Products
+379,Direct,Home > Products > Product Details,3,3,199,False,Product Details
+380,Social,Home > Products > Product Details,3,3,203,False,Product Details
+381,Organic Search,Home > Products > Product Details,3,3,196,False,Product Details
+382,Paid Search,Home > Product Details > Cart,3,3,256,False,Cart
+383,Direct,Products,1,1,178,False,Products
+384,Paid Search,Home > Products,2,2,260,False,Products
+385,Paid Search,Home > Products > Cart,3,3,263,False,Cart
+386,Paid Search,Home,1,1,135,False,Home
+387,Paid Search,Home > Products > Product Details,3,3,195,False,Product Details
+388,Organic Search,Home > Cart > Confirmation,3,3,291,True,Confirmation
+389,Organic Search,Home > Products,2,3,303,False,Products
+390,Organic Search,Home > Products > Cart,3,3,219,False,Cart
+391,Direct,Home > Products,2,2,145,False,Products
+392,Organic Search,Home > Products > Product Details > Checkout > Confirmation,5,5,339,True,Confirmation
+393,Organic Search,Home > Cart > Checkout,3,3,167,False,Checkout
+394,Organic Search,Home,1,1,121,False,Home
+395,Organic Search,Home > Products,2,2,119,False,Products
+396,Organic Search,Home,1,1,183,False,Home
+397,Organic Search,Home,1,1,222,False,Home
+398,Direct,Home > Products,2,2,203,False,Products
+399,Direct,Home > Products > Product Details,3,4,165,False,Product Details
+400,Social,Home > Products > Product Details > Cart > Confirmation,5,5,306,True,Confirmation
+401,Organic Search,Home > Products > Cart,3,4,221,False,Cart
+402,Direct,Home > Products,2,2,151,False,Products
+403,Referral,Home > Products > Cart,3,3,190,False,Cart
+404,Organic Search,Home > Products > Product Details > Checkout,4,4,302,False,Checkout
+405,Organic Search,Home > Products > Product Details,3,3,289,False,Product Details
+406,Direct,Home > Products > Product Details > Cart > Checkout,5,5,264,False,Checkout
+407,Organic Search,Home > Products,2,2,139,False,Products
+408,Referral,Home,1,1,130,False,Home
+409,Social,Home > Products,2,2,176,False,Products
+410,Paid Search,Home > Products,2,2,147,False,Products
+411,Direct,Home,1,1,138,False,Home
+412,Direct,Home > Products,2,2,233,False,Products
+413,Direct,Home,1,1,102,False,Home
+414,Direct,Home > Products,2,2,42,False,Products
+415,Social,Home > Products,2,2,140,False,Products
+416,Referral,Home > Products > Product Details > Cart,4,5,292,False,Cart
+417,Organic Search,Home > Products > Cart,3,3,90,False,Cart
+418,Social,Home > Products > Product Details > Cart,4,4,323,False,Cart
+419,Direct,Product Details,1,1,131,False,Product Details
+420,Referral,Home > Products > Product Details,3,3,235,False,Product Details
+421,Organic Search,Home > Product Details,2,2,191,False,Product Details
+422,Organic Search,Home > Products > Product Details > Checkout > Confirmation,5,6,319,True,Confirmation
+423,Organic Search,Home,1,1,85,False,Home
+424,Direct,Home > Confirmation,2,2,127,True,Confirmation
+425,Organic Search,Home > Product Details > Checkout,3,4,222,False,Checkout
+426,Organic Search,Products,1,2,218,False,Products
+427,Organic Search,Home > Products > Product Details,3,3,300,False,Product Details
+428,Organic Search,Home > Products > Checkout,3,3,217,False,Checkout
+429,Paid Search,Product Details,1,1,171,False,Product Details
+430,Social,Home > Product Details > Checkout > Confirmation,4,4,294,True,Confirmation
+431,Organic Search,Home > Product Details > Cart,3,4,182,False,Cart
+432,Referral,Home > Product Details > Cart,3,5,122,False,Cart
+433,Organic Search,Home > Product Details > Cart,3,3,174,False,Cart
+434,Direct,Home > Products,2,3,207,False,Products
+435,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,343,False,Checkout
+436,Organic Search,Home > Products > Product Details > Checkout,4,4,214,False,Checkout
+437,Social,Home > Checkout,2,3,146,False,Checkout
+438,Organic Search,Home > Products > Product Details > Cart > Confirmation,5,5,302,True,Confirmation
+439,Organic Search,Home > Products > Product Details,3,3,141,False,Product Details
+440,Organic Search,Home,1,1,232,False,Home
+441,Organic Search,Home > Products,2,2,181,False,Products
+442,Direct,Home,1,1,152,False,Home
+443,Organic Search,Home > Products > Product Details > Cart,4,4,241,False,Cart
+444,Paid Search,Home > Product Details,2,2,123,False,Product Details
+445,Referral,Home > Products > Product Details > Checkout,4,4,288,False,Checkout
+446,Organic Search,Home > Products > Checkout,3,3,164,False,Checkout
+447,Referral,Home > Products > Product Details > Checkout,4,4,224,False,Checkout
+448,Social,Home > Products,2,2,227,False,Products
+449,Social,Home > Products,2,2,107,False,Products
+450,Organic Search,Home,1,2,177,False,Home
+451,Organic Search,Home > Products,2,2,67,False,Products
+452,Social,Home > Products,2,3,172,False,Products
+453,Organic Search,Home > Product Details > Cart > Confirmation,4,4,259,True,Confirmation
+454,Direct,Home > Products > Cart,3,3,182,False,Cart
+455,Direct,Home,1,2,145,False,Home
+456,Direct,Home > Products > Product Details > Checkout > Confirmation,5,5,250,True,Confirmation
+457,Organic Search,Home > Products,2,2,245,False,Products
+458,Organic Search,Home > Product Details > Checkout > Confirmation,4,4,252,True,Confirmation
+459,Direct,Home > Products > Confirmation,3,3,267,True,Confirmation
+460,Organic Search,Product Details,1,1,197,False,Product Details
+461,Organic Search,Home > Products,2,2,244,False,Products
+462,Direct,Home > Product Details > Cart > Checkout,4,4,216,False,Checkout
+463,Organic Search,Home > Product Details > Cart > Checkout,4,5,192,False,Checkout
+464,Organic Search,Products,1,1,157,False,Products
+465,Referral,Home > Products > Confirmation,3,4,248,True,Confirmation
+466,Social,Home > Products > Product Details,3,3,294,False,Product Details
+467,Social,Products,1,1,131,False,Products
+468,Social,Home > Products,2,2,188,False,Products
+469,Direct,Home > Products > Product Details,3,3,333,False,Product Details
+470,Organic Search,Products,1,1,145,False,Products
+471,Organic Search,Home > Product Details,2,2,99,False,Product Details
+472,Organic Search,Home > Products > Product Details,3,4,190,False,Product Details
+473,Direct,Home > Product Details > Cart,3,3,278,False,Cart
+474,Direct,Product Details,1,1,179,False,Product Details
+475,Paid Search,Home > Products > Checkout,3,3,199,False,Checkout
+476,Organic Search,Home > Product Details,2,2,191,False,Product Details
+477,Organic Search,Home,1,1,164,False,Home
+478,Social,Home > Product Details > Cart,3,3,197,False,Cart
+479,Organic Search,Home > Products > Product Details > Cart,4,4,231,False,Cart
+480,Organic Search,Home > Product Details > Checkout > Confirmation,4,5,212,True,Confirmation
+481,Direct,Home > Products,2,2,169,False,Products
+482,Social,Home,1,1,141,False,Home
+483,Referral,Home > Product Details,2,2,199,False,Product Details
+484,Organic Search,Home > Products > Product Details > Cart,4,4,419,False,Cart
+485,Direct,Home > Products > Checkout,3,3,78,False,Checkout
+486,Direct,Home > Products,2,2,253,False,Products
+487,Organic Search,Home > Products > Product Details > Checkout,4,4,90,False,Checkout
+488,Organic Search,Home > Products,2,2,187,False,Products
+489,Referral,Home > Products > Product Details,3,4,227,False,Product Details
+490,Organic Search,Home > Products > Product Details,3,3,198,False,Product Details
+491,Paid Search,Home > Product Details,2,2,113,False,Product Details
+492,Paid Search,Home > Products,2,2,196,False,Products
+493,Organic Search,Home > Products,2,2,168,False,Products
+494,Referral,Home > Products > Product Details,3,3,136,False,Product Details
+495,Organic Search,Products,1,1,157,False,Products
+496,Direct,Home > Products,2,2,200,False,Products
+497,Organic Search,Home > Product Details > Checkout,3,4,143,False,Checkout
+498,Organic Search,Home > Products,2,2,189,False,Products
+499,Direct,Home > Products > Product Details,3,3,251,False,Product Details
+500,Direct,Home > Product Details,2,2,231,False,Product Details
+501,Organic Search,Home > Products > Cart > Confirmation,4,4,211,True,Confirmation
+502,Referral,Home > Products,2,2,157,False,Products
+503,Paid Search,Home > Products > Product Details,3,3,178,False,Product Details
+504,Paid Search,Home > Products,2,2,220,False,Products
+505,Paid Search,Home > Product Details > Checkout,3,3,146,False,Checkout
+506,Paid Search,Home > Products > Product Details,3,3,234,False,Product Details
+507,Referral,Home > Products > Product Details,3,4,220,False,Product Details
+508,Organic Search,Home > Products > Cart > Checkout,4,4,245,False,Checkout
+509,Direct,Home,1,1,78,False,Home
+510,Referral,Home > Products > Product Details,3,4,181,False,Product Details
+511,Organic Search,Product Details,1,1,211,False,Product Details
+512,Organic Search,Home,1,1,148,False,Home
+513,Direct,Home > Products > Product Details > Cart,4,4,318,False,Cart
+514,Organic Search,Home,1,1,149,False,Home
+515,Organic Search,Home > Products > Product Details > Checkout,4,4,329,False,Checkout
+516,Referral,Home > Products > Product Details > Checkout > Confirmation,5,5,262,True,Confirmation
+517,Organic Search,Home,1,2,259,False,Home
+518,Organic Search,Home > Products > Product Details,3,3,167,False,Product Details
+519,Direct,Home > Products > Product Details,3,3,257,False,Product Details
+520,Social,Home > Products > Product Details,3,3,259,False,Product Details
+521,Direct,Products,1,2,96,False,Products
+522,Referral,Home > Products > Product Details,3,3,213,False,Product Details
+523,Organic Search,Home > Cart,2,2,275,False,Cart
+524,Social,Home > Products > Product Details,3,3,221,False,Product Details
+525,Organic Search,Home > Products > Product Details > Checkout,4,5,301,False,Checkout
+526,Direct,Home > Products > Product Details > Cart > Checkout,5,5,263,False,Checkout
+527,Direct,Home > Products > Product Details > Cart > Checkout > Confirmation,6,6,344,True,Confirmation
+528,Organic Search,Home,1,1,114,False,Home
+529,Organic Search,Home > Product Details > Cart,3,3,202,False,Cart
+530,Social,Home > Products > Cart > Checkout,4,4,310,False,Checkout
+531,Organic Search,Home > Product Details > Cart,3,4,244,False,Cart
+532,Paid Search,Home > Products > Product Details,3,4,183,False,Product Details
+533,Paid Search,Home,1,1,205,False,Home
+534,Social,Home > Product Details,2,2,117,False,Product Details
+535,Social,Home,1,1,37,False,Home
+536,Organic Search,Home > Products,2,2,160,False,Products
+537,Social,Home > Products,2,3,143,False,Products
+538,Direct,Home,1,2,145,False,Home
+539,Direct,Home > Checkout > Confirmation,3,4,206,True,Confirmation
+540,Organic Search,Home > Products > Cart > Checkout,4,6,335,False,Checkout
+541,Organic Search,Home > Products > Product Details > Cart,4,5,217,False,Cart
+542,Direct,Product Details,1,2,165,False,Product Details
+543,Social,Home > Products,2,2,213,False,Products
+544,Organic Search,Home > Products > Cart,3,4,220,False,Cart
+545,Referral,Home > Products,2,2,285,False,Products
+546,Paid Search,Home > Products,2,2,168,False,Products
+547,Social,Home > Products > Product Details,3,3,209,False,Product Details
+548,Organic Search,Home > Products > Product Details,3,3,248,False,Product Details
+549,Paid Search,Home > Products > Cart > Checkout,4,4,274,False,Checkout
+550,Organic Search,Home,1,1,222,False,Home
+551,Social,Home > Products > Product Details,3,3,263,False,Product Details
+552,Social,Home > Product Details,2,2,134,False,Product Details
+553,Organic Search,Home > Products > Product Details > Cart > Confirmation,5,5,363,True,Confirmation
+554,Referral,Home > Products > Product Details > Cart,4,4,222,False,Cart
+555,Direct,Home > Products > Checkout,3,3,170,False,Checkout
+556,Direct,Home > Products > Product Details,3,3,238,False,Product Details
+557,Direct,Home > Products > Product Details > Cart,4,5,306,False,Cart
+558,Direct,Home,1,2,191,False,Home
+559,Organic Search,Home > Products,2,2,190,False,Products
+560,Organic Search,Home > Products > Checkout,3,3,139,False,Checkout
+561,Direct,Home > Product Details,2,3,141,False,Product Details
+562,Organic Search,Home > Products > Product Details > Cart,4,5,259,False,Cart
+563,Direct,Home > Products > Cart > Checkout,4,4,295,False,Checkout
+564,Social,Product Details,1,1,178,False,Product Details
+565,Social,Home > Products > Product Details > Cart,4,5,398,False,Cart
+566,Referral,Home,1,2,129,False,Home
+567,Organic Search,Home > Product Details > Confirmation,3,5,250,True,Confirmation
+568,Organic Search,Home,1,1,157,False,Home
+569,Referral,Home > Products,2,2,259,False,Products
+570,Referral,Home,1,3,110,False,Home
+571,Paid Search,Home,1,1,184,False,Home
+572,Organic Search,Home,1,1,38,False,Home
+573,Social,Home > Product Details > Cart > Checkout,4,5,239,False,Checkout
+574,Organic Search,Home > Product Details > Checkout,3,4,245,False,Checkout
+575,Direct,Home > Products > Product Details > Cart,4,4,282,False,Cart
+576,Organic Search,Home > Products > Cart,3,3,193,False,Cart
+577,Social,Home > Products > Product Details,3,3,194,False,Product Details
+578,Organic Search,Home > Product Details > Cart > Checkout,4,4,361,False,Checkout
+579,Social,Home > Products > Product Details > Checkout,4,4,246,False,Checkout
+580,Organic Search,Home > Products,2,2,233,False,Products
+581,Social,Home > Product Details > Cart > Checkout,4,4,270,False,Checkout
+582,Organic Search,Home > Products > Product Details,3,3,105,False,Product Details
+583,Organic Search,Home > Products > Product Details,3,3,266,False,Product Details
+584,Organic Search,Home > Products,2,3,207,False,Products
+585,Organic Search,Home,1,1,280,False,Home
+586,Organic Search,Home > Products > Product Details > Checkout,4,4,328,False,Checkout
+587,Organic Search,Home > Products > Product Details > Cart > Checkout,5,6,284,False,Checkout
+588,Organic Search,Home > Products > Product Details,3,4,285,False,Product Details
+589,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,322,False,Checkout
+590,Referral,Products,1,1,252,False,Products
+591,Organic Search,Product Details,1,1,126,False,Product Details
+592,Organic Search,Home > Products,2,3,124,False,Products
+593,Organic Search,Home,1,1,115,False,Home
+594,Direct,Home > Product Details > Checkout,3,3,279,False,Checkout
+595,Organic Search,Home > Cart > Checkout,3,4,289,False,Checkout
+596,Direct,Home,1,2,173,False,Home
+597,Social,Home > Products > Product Details > Cart,4,5,332,False,Cart
+598,Paid Search,Products,1,1,135,False,Products
+599,Direct,Home,1,1,171,False,Home
+600,Organic Search,Home > Product Details > Cart > Checkout,4,4,264,False,Checkout
+601,Direct,Home > Products > Product Details > Cart,4,4,265,False,Cart
+602,Organic Search,Home > Products,2,3,180,False,Products
+603,Organic Search,Product Details,1,1,86,False,Product Details
+604,Organic Search,Home > Products > Product Details,3,3,270,False,Product Details
+605,Organic Search,Home > Products > Cart,3,3,231,False,Cart
+606,Organic Search,Home > Product Details > Confirmation,3,3,291,True,Confirmation
+607,Organic Search,Home > Product Details,2,2,186,False,Product Details
+608,Organic Search,Home > Products > Product Details > Cart,4,4,125,False,Cart
+609,Direct,Home > Products > Product Details > Cart,4,4,208,False,Cart
+610,Organic Search,Home,1,2,8,False,Home
+611,Social,Home,1,1,94,False,Home
+612,Organic Search,Home > Product Details > Checkout,3,3,150,False,Checkout
+613,Organic Search,Home > Products > Checkout,3,3,207,False,Checkout
+614,Referral,Home > Products > Product Details > Checkout,4,4,304,False,Checkout
+615,Organic Search,Home > Products > Product Details,3,3,218,False,Product Details
+616,Direct,Home > Products,2,3,194,False,Products
+617,Organic Search,Home > Products > Product Details,3,3,164,False,Product Details
+618,Direct,Home > Products,2,2,141,False,Products
+619,Referral,Home > Products,2,2,198,False,Products
+620,Organic Search,Home > Products > Product Details,3,3,206,False,Product Details
+621,Direct,Home > Checkout,2,2,170,False,Checkout
+622,Organic Search,Product Details,1,1,257,False,Product Details
+623,Direct,Products,1,1,140,False,Products
+624,Organic Search,Home > Products > Product Details > Checkout,4,5,354,False,Checkout
+625,Paid Search,Home,1,2,112,False,Home
+626,Organic Search,Home > Product Details > Checkout,3,3,239,False,Checkout
+627,Direct,Home > Products > Product Details,3,3,296,False,Product Details
+628,Organic Search,Home > Products > Product Details > Cart,4,5,118,False,Cart
+629,Organic Search,Home > Products > Product Details,3,3,318,False,Product Details
+630,Direct,Home > Product Details,2,2,232,False,Product Details
+631,Direct,Home > Product Details,2,3,182,False,Product Details
+632,Organic Search,Home > Products > Product Details,3,3,278,False,Product Details
+633,Organic Search,Home > Product Details,2,2,187,False,Product Details
+634,Referral,Home > Products,2,2,180,False,Products
+635,Social,Product Details,1,1,121,False,Product Details
+636,Social,Home > Products > Product Details > Cart > Checkout,5,5,355,False,Checkout
+637,Organic Search,Home > Products > Checkout,3,3,206,False,Checkout
+638,Organic Search,Products,1,1,318,False,Products
+639,Direct,Home > Product Details,2,2,122,False,Product Details
+640,Social,Home > Products > Cart,3,4,193,False,Cart
+641,Direct,Home > Products > Product Details > Cart,4,5,202,False,Cart
+642,Organic Search,Home > Cart,2,2,253,False,Cart
+643,Social,Home > Products > Product Details,3,4,148,False,Product Details
+644,Organic Search,Home > Products > Cart,3,3,303,False,Cart
+645,Direct,Home > Products > Product Details,3,3,210,False,Product Details
+646,Paid Search,Home,1,1,169,False,Home
+647,Social,Home > Products > Product Details,3,5,283,False,Product Details
+648,Organic Search,Product Details,1,1,236,False,Product Details
+649,Organic Search,Home > Products > Product Details,3,4,220,False,Product Details
+650,Organic Search,Product Details,1,2,144,False,Product Details
+651,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,359,False,Checkout
+652,Direct,Home > Product Details > Cart,3,4,320,False,Cart
+653,Paid Search,Home > Product Details > Checkout > Confirmation,4,6,260,True,Confirmation
+654,Referral,Home > Products > Product Details,3,3,292,False,Product Details
+655,Organic Search,Home,1,1,191,False,Home
+656,Organic Search,Home,1,2,123,False,Home
+657,Organic Search,Home > Product Details,2,2,165,False,Product Details
+658,Organic Search,Home > Products > Product Details > Checkout,4,4,404,False,Checkout
+659,Social,Home,1,2,134,False,Home
+660,Organic Search,Home > Product Details > Cart > Checkout,4,5,219,False,Checkout
+661,Direct,Home > Product Details,2,2,308,False,Product Details
+662,Referral,Home > Products,2,2,207,False,Products
+663,Direct,Home > Product Details > Checkout > Confirmation,4,4,274,True,Confirmation
+664,Direct,Home > Products > Checkout,3,4,94,False,Checkout
+665,Direct,Home > Products,2,2,168,False,Products
+666,Organic Search,Home > Product Details,2,2,133,False,Product Details
+667,Direct,Home,1,2,138,False,Home
+668,Direct,Product Details,1,1,109,False,Product Details
+669,Direct,Home > Products,2,2,78,False,Products
+670,Organic Search,Home > Cart,2,2,207,False,Cart
+671,Organic Search,Home > Product Details > Cart,3,3,272,False,Cart
+672,Organic Search,Home > Products > Cart,3,4,86,False,Cart
+673,Organic Search,Home > Products,2,3,178,False,Products
+674,Organic Search,Home > Products,2,2,150,False,Products
+675,Organic Search,Home > Products > Product Details > Confirmation,4,5,300,True,Confirmation
+676,Organic Search,Home > Products,2,4,94,False,Products
+677,Direct,Home > Products > Product Details > Cart > Checkout,5,6,200,False,Checkout
+678,Direct,Home > Products > Cart,3,4,173,False,Cart
+679,Social,Home > Product Details > Checkout > Confirmation,4,6,292,True,Confirmation
+680,Paid Search,Home > Products,2,2,268,False,Products
+681,Organic Search,Products,1,1,130,False,Products
+682,Social,Home > Products > Product Details,3,3,268,False,Product Details
+683,Organic Search,Home > Products > Confirmation,3,3,118,True,Confirmation
+684,Direct,Product Details,1,1,53,False,Product Details
+685,Direct,Home > Products > Product Details,3,4,168,False,Product Details
+686,Direct,Home > Product Details > Checkout,3,4,260,False,Checkout
+687,Social,Home > Products > Product Details,3,3,157,False,Product Details
+688,Social,Products,1,1,145,False,Products
+689,Direct,Home > Products > Product Details,3,3,218,False,Product Details
+690,Paid Search,Home,1,1,112,False,Home
+691,Organic Search,Home > Products > Product Details,3,4,204,False,Product Details
+692,Organic Search,Home > Product Details,2,4,246,False,Product Details
+693,Paid Search,Products,1,1,144,False,Products
+694,Referral,Home > Checkout,2,3,45,False,Checkout
+695,Direct,Home > Product Details > Checkout,3,5,195,False,Checkout
+696,Organic Search,Home > Products > Cart > Checkout,4,6,115,False,Checkout
+697,Organic Search,Home > Products > Product Details,3,3,224,False,Product Details
+698,Organic Search,Home,1,1,174,False,Home
+699,Organic Search,Home > Cart,2,2,119,False,Cart
+700,Organic Search,Home > Products > Product Details,3,3,211,False,Product Details
+701,Organic Search,Home,1,1,142,False,Home
+702,Organic Search,Home > Product Details > Cart,3,4,249,False,Cart
+703,Social,Home > Products,2,2,303,False,Products
+704,Referral,Home,1,1,205,False,Home
+705,Direct,Home,1,1,158,False,Home
+706,Social,Home > Cart > Confirmation,3,3,243,True,Confirmation
+707,Paid Search,Home > Products > Cart > Checkout,4,4,300,False,Checkout
+708,Organic Search,Home > Products > Product Details,3,3,249,False,Product Details
+709,Social,Home,1,2,132,False,Home
+710,Paid Search,Home > Product Details > Confirmation,3,3,156,True,Confirmation
+711,Direct,Home,1,2,186,False,Home
+712,Direct,Home > Products,2,2,144,False,Products
+713,Organic Search,Home,1,1,156,False,Home
+714,Direct,Home > Product Details,2,2,103,False,Product Details
+715,Paid Search,Home > Products > Product Details,3,3,201,False,Product Details
+716,Direct,Home > Products > Product Details > Checkout,4,4,373,False,Checkout
+717,Organic Search,Home > Products > Product Details,3,3,332,False,Product Details
+718,Organic Search,Home > Product Details > Checkout,3,3,210,False,Checkout
+719,Referral,Home > Cart,2,3,188,False,Cart
+720,Direct,Home > Products > Product Details,3,3,272,False,Product Details
+721,Organic Search,Home > Products > Product Details,3,3,193,False,Product Details
+722,Organic Search,Home > Product Details,2,2,242,False,Product Details
+723,Organic Search,Home > Cart > Checkout > Confirmation,4,5,272,True,Confirmation
+724,Organic Search,Home > Product Details > Cart,3,4,243,False,Cart
+725,Direct,Home > Products > Product Details,3,3,200,False,Product Details
+726,Direct,Products,1,1,197,False,Products
+727,Paid Search,Home > Products > Cart > Checkout,4,4,269,False,Checkout
+728,Direct,Home > Product Details,2,3,204,False,Product Details
+729,Organic Search,Products,1,1,232,False,Products
+730,Direct,Home > Products,2,3,197,False,Products
+731,Organic Search,Home,1,2,109,False,Home
+732,Direct,Home > Products,2,2,157,False,Products
+733,Organic Search,Home,1,2,95,False,Home
+734,Referral,Home > Products > Product Details,3,3,255,False,Product Details
+735,Direct,Home,1,1,86,False,Home
+736,Direct,Home > Products > Cart > Checkout,4,4,285,False,Checkout
+737,Social,Home > Product Details,2,2,132,False,Product Details
+738,Organic Search,Home > Products > Product Details,3,3,286,False,Product Details
+739,Organic Search,Home > Products > Product Details,3,3,255,False,Product Details
+740,Paid Search,Home > Cart > Confirmation,3,4,171,True,Confirmation
+741,Paid Search,Home,1,1,245,False,Home
+742,Organic Search,Home > Products > Product Details,3,4,190,False,Product Details
+743,Organic Search,Home > Products > Product Details > Cart,4,4,269,False,Cart
+744,Referral,Home > Products > Product Details > Checkout,4,4,252,False,Checkout
+745,Direct,Home,1,1,123,False,Home
+746,Social,Home > Product Details > Cart,3,3,167,False,Cart
+747,Organic Search,Home,1,1,177,False,Home
+748,Paid Search,Home > Product Details > Cart,3,3,150,False,Cart
+749,Organic Search,Home > Products > Product Details,3,3,298,False,Product Details
+750,Referral,Home > Products,2,2,111,False,Products
+751,Referral,Products,1,1,70,False,Products
+752,Paid Search,Home > Products > Product Details > Cart > Checkout,5,5,349,False,Checkout
+753,Organic Search,Home > Product Details,2,2,153,False,Product Details
+754,Referral,Home > Products,2,3,144,False,Products
+755,Paid Search,Home > Products > Product Details,3,3,205,False,Product Details
+756,Social,Product Details,1,1,107,False,Product Details
+757,Paid Search,Home > Products > Cart,3,3,286,False,Cart
+758,Direct,Home > Products > Product Details > Cart > Confirmation,5,5,264,True,Confirmation
+759,Organic Search,Home,1,2,194,False,Home
+760,Social,Home > Products > Product Details > Cart,4,4,271,False,Cart
+761,Social,Home > Products,2,2,238,False,Products
+762,Organic Search,Home > Confirmation,2,3,198,True,Confirmation
+763,Direct,Home > Products > Product Details > Cart,4,4,160,False,Cart
+764,Organic Search,Home > Products > Product Details > Cart,4,4,305,False,Cart
+765,Organic Search,Home > Products > Product Details,3,3,198,False,Product Details
+766,Direct,Home > Product Details > Cart > Confirmation,4,4,433,True,Confirmation
+767,Organic Search,Home > Products,2,2,202,False,Products
+768,Social,Home > Products > Product Details,3,3,211,False,Product Details
+769,Direct,Home > Products > Checkout,3,4,188,False,Checkout
+770,Organic Search,Home,1,1,142,False,Home
+771,Social,Home > Product Details,2,2,225,False,Product Details
+772,Organic Search,Home > Products > Product Details > Checkout > Confirmation,5,7,299,True,Confirmation
+773,Social,Home > Products > Product Details > Checkout,4,5,252,False,Checkout
+774,Organic Search,Home > Products > Product Details > Cart > Confirmation,5,5,372,True,Confirmation
+775,Social,Home > Product Details,2,2,202,False,Product Details
+776,Direct,Home > Product Details > Checkout,3,3,322,False,Checkout
+777,Social,Home > Product Details,2,2,64,False,Product Details
+778,Organic Search,Home > Product Details > Checkout > Confirmation,4,4,201,True,Confirmation
+779,Direct,Home > Products,2,3,178,False,Products
+780,Organic Search,Home > Product Details,2,2,363,False,Product Details
+781,Organic Search,Products,1,1,64,False,Products
+782,Social,Products,1,1,200,False,Products
+783,Organic Search,Home > Products > Product Details > Checkout,4,4,239,False,Checkout
+784,Organic Search,Home > Products > Product Details,3,3,160,False,Product Details
+785,Referral,Home > Products > Cart,3,4,313,False,Cart
+786,Organic Search,Home > Products > Product Details > Cart,4,4,208,False,Cart
+787,Direct,Home,1,1,135,False,Home
+788,Organic Search,Home > Products,2,3,185,False,Products
+789,Organic Search,Home > Product Details,2,2,212,False,Product Details
+790,Organic Search,Home,1,1,206,False,Home
+791,Referral,Home,1,2,135,False,Home
+792,Paid Search,Home > Products > Product Details,3,4,201,False,Product Details
+793,Paid Search,Home,1,1,139,False,Home
+794,Organic Search,Home > Products > Cart > Checkout,4,5,208,False,Checkout
+795,Referral,Home > Product Details > Checkout,3,3,232,False,Checkout
+796,Organic Search,Home > Products > Product Details,3,4,239,False,Product Details
+797,Paid Search,Home > Products > Product Details,3,3,213,False,Product Details
+798,Organic Search,Home > Products > Product Details > Checkout,4,6,378,False,Checkout
+799,Direct,Home > Products,2,2,129,False,Products
+800,Social,Home > Products > Product Details > Cart,4,4,260,False,Cart
+801,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,303,False,Checkout
+802,Paid Search,Home > Products > Product Details > Cart > Checkout > Confirmation,6,6,316,True,Confirmation
+803,Direct,Home,1,1,207,False,Home
+804,Direct,Products,1,2,139,False,Products
+805,Direct,Home > Products > Product Details,3,3,178,False,Product Details
+806,Organic Search,Home > Products > Product Details > Checkout,4,4,311,False,Checkout
+807,Direct,Home > Products > Confirmation,3,3,265,True,Confirmation
+808,Social,Home > Products,2,2,184,False,Products
+809,Referral,Home,1,1,260,False,Home
+810,Organic Search,Home > Products,2,4,171,False,Products
+811,Organic Search,Home > Product Details > Checkout,3,3,224,False,Checkout
+812,Direct,Home > Products > Cart,3,3,370,False,Cart
+813,Social,Home > Product Details > Confirmation,3,3,211,True,Confirmation
+814,Organic Search,Home,1,1,54,False,Home
+815,Paid Search,Home > Product Details > Checkout,3,3,143,False,Checkout
+816,Referral,Home > Product Details,2,3,202,False,Product Details
+817,Direct,Home > Products,2,2,192,False,Products
+818,Organic Search,Home,1,1,196,False,Home
+819,Organic Search,Home > Products > Product Details,3,3,171,False,Product Details
+820,Organic Search,Home > Product Details > Confirmation,3,3,262,True,Confirmation
+821,Organic Search,Home > Product Details > Cart > Checkout,4,4,207,False,Checkout
+822,Direct,Home > Products > Product Details,3,3,445,False,Product Details
+823,Organic Search,Home > Products > Product Details > Cart,4,4,253,False,Cart
+824,Direct,Home > Products > Product Details > Checkout,4,4,302,False,Checkout
+825,Organic Search,Home,1,2,118,False,Home
+826,Referral,Home > Products,2,2,114,False,Products
+827,Organic Search,Home > Product Details > Cart > Confirmation,4,4,288,True,Confirmation
+828,Referral,Home > Products > Product Details,3,3,183,False,Product Details
+829,Direct,Home > Products > Product Details > Checkout,4,4,349,False,Checkout
+830,Direct,Home > Products > Cart > Checkout > Confirmation,5,5,260,True,Confirmation
+831,Direct,Home > Cart > Checkout,3,3,135,False,Checkout
+832,Organic Search,Home > Product Details,2,2,279,False,Product Details
+833,Organic Search,Home > Products > Confirmation,3,4,130,True,Confirmation
+834,Paid Search,Home > Products > Product Details,3,3,215,False,Product Details
+835,Organic Search,Home > Cart > Checkout > Confirmation,4,6,227,True,Confirmation
+836,Organic Search,Products,1,1,142,False,Products
+837,Social,Home > Products > Checkout,3,3,169,False,Checkout
+838,Referral,Product Details,1,1,111,False,Product Details
+839,Organic Search,Home > Product Details > Cart,3,3,138,False,Cart
+840,Direct,Home > Products,2,2,212,False,Products
+841,Organic Search,Home > Products > Product Details > Checkout,4,5,284,False,Checkout
+842,Referral,Home > Products > Checkout,3,3,213,False,Checkout
+843,Direct,Home > Product Details,2,2,247,False,Product Details
+844,Organic Search,Home > Products > Checkout,3,3,152,False,Checkout
+845,Direct,Home > Products > Product Details > Cart > Confirmation,5,5,338,True,Confirmation
+846,Referral,Home > Products > Product Details > Cart,4,5,309,False,Cart
+847,Organic Search,Home,1,1,230,False,Home
+848,Direct,Home > Products > Product Details,3,4,145,False,Product Details
+849,Organic Search,Home > Product Details > Checkout > Confirmation,4,4,376,True,Confirmation
+850,Organic Search,Home > Products > Product Details,3,5,240,False,Product Details
+851,Direct,Home,1,2,149,False,Home
+852,Organic Search,Home > Products,2,2,210,False,Products
+853,Social,Home > Products > Product Details > Cart,4,4,199,False,Cart
+854,Organic Search,Home > Product Details,2,2,94,False,Product Details
+855,Direct,Home > Products > Product Details,3,3,214,False,Product Details
+856,Organic Search,Home,1,1,154,False,Home
+857,Direct,Home,1,1,201,False,Home
+858,Social,Home,1,1,74,False,Home
+859,Organic Search,Home > Products > Product Details,3,3,162,False,Product Details
+860,Direct,Home > Products > Cart > Checkout,4,5,262,False,Checkout
+861,Social,Home > Product Details > Cart,3,3,153,False,Cart
+862,Social,Home,1,1,48,False,Home
+863,Organic Search,Home > Products,2,2,230,False,Products
+864,Organic Search,Product Details,1,1,130,False,Product Details
+865,Organic Search,Home > Products > Cart,3,5,246,False,Cart
+866,Organic Search,Home,1,1,178,False,Home
+867,Organic Search,Home > Products > Product Details > Checkout,4,4,278,False,Checkout
+868,Referral,Home > Products > Product Details > Cart,4,4,362,False,Cart
+869,Organic Search,Home > Products > Product Details,3,4,196,False,Product Details
+870,Paid Search,Home > Products > Product Details,3,3,184,False,Product Details
+871,Social,Home > Products > Product Details > Cart > Confirmation,5,5,392,True,Confirmation
+872,Direct,Home > Checkout,2,2,62,False,Checkout
+873,Direct,Home,1,1,132,False,Home
+874,Social,Home,1,2,95,False,Home
+875,Social,Home > Product Details > Cart,3,4,224,False,Cart
+876,Paid Search,Home > Product Details,2,2,263,False,Product Details
+877,Social,Home > Products,2,3,145,False,Products
+878,Direct,Home > Product Details > Cart > Checkout,4,5,247,False,Checkout
+879,Paid Search,Products,1,1,127,False,Products
+880,Organic Search,Home > Products > Cart,3,3,225,False,Cart
+881,Organic Search,Home > Checkout > Confirmation,3,3,206,True,Confirmation
+882,Social,Products,1,1,117,False,Products
+883,Organic Search,Home > Products,2,3,167,False,Products
+884,Direct,Home > Products,2,2,217,False,Products
+885,Referral,Home > Products > Product Details > Cart,4,6,340,False,Cart
+886,Organic Search,Home > Products,2,2,149,False,Products
+887,Direct,Home > Products > Product Details > Cart,4,5,305,False,Cart
+888,Direct,Home > Products,2,2,263,False,Products
+889,Organic Search,Home > Products > Product Details,3,3,227,False,Product Details
+890,Referral,Home,1,1,155,False,Home
+891,Direct,Home > Products > Product Details,3,3,160,False,Product Details
+892,Organic Search,Home > Products > Product Details > Cart > Checkout,5,7,392,False,Checkout
+893,Direct,Home,1,1,211,False,Home
+894,Organic Search,Home > Products > Cart,3,3,209,False,Cart
+895,Referral,Home > Cart,2,2,117,False,Cart
+896,Organic Search,Home > Product Details,2,2,224,False,Product Details
+897,Organic Search,Home,1,3,125,False,Home
+898,Organic Search,Home,1,1,14,False,Home
+899,Referral,Home > Product Details > Checkout,3,3,275,False,Checkout
+900,Organic Search,Home > Products,2,2,235,False,Products
+901,Organic Search,Home > Products > Product Details,3,3,149,False,Product Details
+902,Direct,Home > Products > Product Details > Cart,4,4,253,False,Cart
+903,Paid Search,Home > Products,2,3,234,False,Products
+904,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,354,False,Checkout
+905,Referral,Home > Cart,2,2,217,False,Cart
+906,Direct,Home,1,1,147,False,Home
+907,Organic Search,Home > Product Details > Checkout,3,3,133,False,Checkout
+908,Organic Search,Home > Products,2,2,63,False,Products
+909,Organic Search,Home > Product Details,2,2,72,False,Product Details
+910,Organic Search,Home > Products > Product Details > Confirmation,4,4,243,True,Confirmation
+911,Direct,Home,1,1,151,False,Home
+912,Direct,Home > Products,2,2,149,False,Products
+913,Organic Search,Home > Products > Product Details > Cart,4,5,171,False,Cart
+914,Paid Search,Home > Products,2,2,212,False,Products
+915,Paid Search,Home > Products,2,2,163,False,Products
+916,Organic Search,Home > Products > Cart > Checkout,4,6,290,False,Checkout
+917,Organic Search,Home > Products > Product Details,3,4,320,False,Product Details
+918,Organic Search,Home > Products,2,2,175,False,Products
+919,Paid Search,Home,1,2,122,False,Home
+920,Organic Search,Products,1,2,197,False,Products
+921,Paid Search,Home > Products > Product Details,3,3,164,False,Product Details
+922,Referral,Home > Products > Product Details > Cart,4,5,230,False,Cart
+923,Organic Search,Home > Products,2,2,171,False,Products
+924,Direct,Home > Products,2,3,214,False,Products
+925,Organic Search,Home,1,1,75,False,Home
+926,Organic Search,Home > Products,2,2,208,False,Products
+927,Organic Search,Home > Products > Product Details > Cart,4,5,252,False,Cart
+928,Direct,Home > Product Details,2,2,218,False,Product Details
+929,Direct,Home > Products > Cart,3,4,235,False,Cart
+930,Organic Search,Home > Product Details > Cart > Confirmation,4,4,287,True,Confirmation
+931,Organic Search,Home > Product Details > Cart,3,3,236,False,Cart
+932,Referral,Home > Products > Product Details,3,3,175,False,Product Details
+933,Direct,Home > Products > Product Details,3,3,207,False,Product Details
+934,Organic Search,Home > Cart,2,2,285,False,Cart
+935,Organic Search,Home > Products > Product Details,3,3,290,False,Product Details
+936,Organic Search,Home > Products > Cart,3,3,173,False,Cart
+937,Paid Search,Home > Products > Product Details > Cart,4,5,140,False,Cart
+938,Organic Search,Home > Products > Product Details > Cart,4,5,304,False,Cart
+939,Organic Search,Home > Products,2,2,223,False,Products
+940,Organic Search,Home,1,3,70,False,Home
+941,Organic Search,Home > Products > Product Details > Cart > Confirmation,5,5,323,True,Confirmation
+942,Paid Search,Home > Products > Product Details > Cart > Checkout,5,5,202,False,Checkout
+943,Direct,Home > Products > Product Details,3,3,134,False,Product Details
+944,Direct,Home > Product Details,2,3,182,False,Product Details
+945,Direct,Home,1,1,134,False,Home
+946,Direct,Home > Products > Cart > Confirmation,4,6,233,True,Confirmation
+947,Paid Search,Home > Products > Product Details,3,4,198,False,Product Details
+948,Organic Search,Home > Products > Product Details,3,3,187,False,Product Details
+949,Organic Search,Home,1,1,91,False,Home
+950,Organic Search,Products,1,1,34,False,Products
+951,Organic Search,Home > Cart > Checkout,3,3,272,False,Checkout
+952,Referral,Home > Products > Product Details,3,3,229,False,Product Details
+953,Social,Home > Products > Cart,3,3,276,False,Cart
+954,Direct,Home > Products,2,3,156,False,Products
+955,Paid Search,Home > Product Details > Cart > Checkout,4,6,229,False,Checkout
+956,Organic Search,Home > Products,2,2,140,False,Products
+957,Referral,Home,1,2,99,False,Home
+958,Organic Search,Home > Cart > Checkout,3,4,278,False,Checkout
+959,Organic Search,Home > Products > Product Details,3,5,192,False,Product Details
+960,Paid Search,Home > Products > Product Details,3,3,256,False,Product Details
+961,Paid Search,Home > Products,2,2,108,False,Products
+962,Social,Home,1,1,126,False,Home
+963,Paid Search,Home > Products,2,2,133,False,Products
+964,Referral,Home,1,1,206,False,Home
+965,Organic Search,Home > Product Details > Cart,3,5,222,False,Cart
+966,Organic Search,Home,1,1,153,False,Home
+967,Direct,Home > Product Details > Confirmation,3,3,234,True,Confirmation
+968,Organic Search,Home > Products > Product Details,3,4,259,False,Product Details
+969,Organic Search,Home > Products > Product Details,3,4,133,False,Product Details
+970,Direct,Home > Products > Product Details,3,3,216,False,Product Details
+971,Organic Search,Home > Products > Product Details,3,3,157,False,Product Details
+972,Organic Search,Product Details,1,1,232,False,Product Details
+973,Social,Home > Product Details,2,2,182,False,Product Details
+974,Organic Search,Home > Products > Product Details > Cart > Checkout,5,5,275,False,Checkout
+975,Direct,Home > Products,2,2,226,False,Products
+976,Social,Home > Products > Product Details > Cart,4,4,369,False,Cart
+977,Direct,Home > Products,2,2,237,False,Products
+978,Organic Search,Home,1,1,147,False,Home
+979,Paid Search,Product Details,1,1,190,False,Product Details
+980,Organic Search,Home > Cart,2,2,199,False,Cart
+981,Organic Search,Home > Cart,2,3,193,False,Cart
+982,Direct,Home > Products > Confirmation,3,3,130,True,Confirmation
+983,Direct,Home > Products > Cart > Confirmation,4,4,257,True,Confirmation
+984,Organic Search,Home > Products,2,2,243,False,Products
+985,Organic Search,Home > Products > Product Details > Checkout > Confirmation,5,5,377,True,Confirmation
+986,Referral,Home > Products,2,2,232,False,Products
+987,Organic Search,Home,1,1,102,False,Home
+988,Social,Home > Product Details > Cart,3,5,228,False,Cart
+989,Organic Search,Product Details,1,1,209,False,Product Details
+990,Direct,Products,1,1,187,False,Products
+991,Paid Search,Home > Product Details > Cart > Checkout,4,4,251,False,Checkout
+992,Direct,Home > Products,2,2,159,False,Products
+993,Organic Search,Product Details,1,2,162,False,Product Details
+994,Organic Search,Home > Product Details > Checkout,3,3,123,False,Checkout
+995,Organic Search,Home > Products > Checkout,3,5,245,False,Checkout
+996,Paid Search,Home > Products > Product Details > Cart > Checkout,5,5,263,False,Checkout
+997,Direct,Home > Products > Checkout,3,4,199,False,Checkout
+998,Organic Search,Home,1,1,128,False,Home
+999,Paid Search,Home > Product Details > Cart,3,3,211,False,Cart
+1000,Social,Home > Products > Product Details,3,3,243,False,Product Details

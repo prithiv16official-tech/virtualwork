@@ -1,0 +1,6 @@
+TASK 3 — QUICK FINDINGS
+Users/Sessions: 1000
+Page views: 2861
+Average engagement: 3.4 minutes
+Conversion rate: 10.5%
+Top traffic source: Organic Search
