@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a0329fc4e9bfe608c071258ae63feeed {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a0329fc4e9bfe608c071258ae63feeed" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a0329fc4e9bfe608c071258ae63feeed = L.map(
+                "map_a0329fc4e9bfe608c071258ae63feeed",
+                {
+                    center: [20.5, 78.9],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1b4f114809ffb5be85140dbe7075dd8d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1b4f114809ffb5be85140dbe7075dd8d.addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+            var heat_map_4274da340f7daf646b0be9031ef706c2 = L.heatLayer(
+                [[22.7196, 75.8577, 62.0], [11.6643, 78.146, 55.0], [10.7905, 78.7047, 52.0], [9.9312, 76.2673, 68.0], [20.2961, 85.8245, 60.0], [9.9252, 78.1198, 58.0], [17.6868, 83.2185, 61.0], [11.0168, 76.9558, 63.0], [26.9124, 75.7873, 70.0], [26.8467, 80.9462, 74.0], [23.0225, 72.5714, 78.0], [18.5204, 73.8567, 79.0], [19.076, 72.8777, 91.0], [28.6139, 77.209, 90.0], [12.9716, 77.5946, 88.0], [13.0827, 80.2707, 82.0], [17.385, 78.4867, 76.0], [22.5726, 88.3639, 81.0]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 25,
+  "blur": 18,
+}
+            );
+        
+    
+            heat_map_4274da340f7daf646b0be9031ef706c2.addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+            var circle_marker_06b662bfec39589a9b9ba702932d5f90 = L.circleMarker(
+                [22.7196, 75.8577],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_1e36caafa7df0d2834066c2452a230a1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_32d750395f4e3dcfc1128b51a1d84bec = $(`<div id="html_32d750395f4e3dcfc1128b51a1d84bec" style="width: 100.0%; height: 100.0%;"><b>Indore</b><br>Sales: ₹48,527<br>Demand: 62<br>Presence: 37.0<br>Market gap: 25.0<br>Opportunity score: 62.4</div>`)[0];
+                popup_1e36caafa7df0d2834066c2452a230a1.setContent(html_32d750395f4e3dcfc1128b51a1d84bec);
+            
+        
+
+        circle_marker_06b662bfec39589a9b9ba702932d5f90.bindPopup(popup_1e36caafa7df0d2834066c2452a230a1)
+        ;
+
+        
+    
+    
+            circle_marker_06b662bfec39589a9b9ba702932d5f90.bindTooltip(
+                `<div>
+                     Indore — Opportunity 62.4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_33a1d6bb80ce7412724e31f2baf1dc77 = L.circleMarker(
+                [11.6643, 78.146],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_2d5742a6bc70e60dc278c197382f44ce = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9a903bb7a22515b6305bf975f3693104 = $(`<div id="html_9a903bb7a22515b6305bf975f3693104" style="width: 100.0%; height: 100.0%;"><b>Salem</b><br>Sales: ₹37,521<br>Demand: 55<br>Presence: 28.5<br>Market gap: 26.5<br>Opportunity score: 61.6</div>`)[0];
+                popup_2d5742a6bc70e60dc278c197382f44ce.setContent(html_9a903bb7a22515b6305bf975f3693104);
+            
+        
+
+        circle_marker_33a1d6bb80ce7412724e31f2baf1dc77.bindPopup(popup_2d5742a6bc70e60dc278c197382f44ce)
+        ;
+
+        
+    
+    
+            circle_marker_33a1d6bb80ce7412724e31f2baf1dc77.bindTooltip(
+                `<div>
+                     Salem — Opportunity 61.6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e2280bac6386c5772861625c730ee5e9 = L.circleMarker(
+                [10.7905, 78.7047],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_6088c735d5bab665a7569730a2470ccc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6c06c25cd12070c9ddc1bac98fca9a2f = $(`<div id="html_6c06c25cd12070c9ddc1bac98fca9a2f" style="width: 100.0%; height: 100.0%;"><b>Trichy</b><br>Sales: ₹40,648<br>Demand: 52<br>Presence: 25.3<br>Market gap: 26.7<br>Opportunity score: 61.1</div>`)[0];
+                popup_6088c735d5bab665a7569730a2470ccc.setContent(html_6c06c25cd12070c9ddc1bac98fca9a2f);
+            
+        
+
+        circle_marker_e2280bac6386c5772861625c730ee5e9.bindPopup(popup_6088c735d5bab665a7569730a2470ccc)
+        ;
+
+        
+    
+    
+            circle_marker_e2280bac6386c5772861625c730ee5e9.bindTooltip(
+                `<div>
+                     Trichy — Opportunity 61.1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f1f436795f81ee1e274e8f2bc325d565 = L.circleMarker(
+                [9.9312, 76.2673],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_b6ceb9e40b1e00ea6025a57d311ea89b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_92824d89a4915dadf63146fa29945581 = $(`<div id="html_92824d89a4915dadf63146fa29945581" style="width: 100.0%; height: 100.0%;"><b>Kochi</b><br>Sales: ₹42,785<br>Demand: 68<br>Presence: 49.7<br>Market gap: 18.3<br>Opportunity score: 60.9</div>`)[0];
+                popup_b6ceb9e40b1e00ea6025a57d311ea89b.setContent(html_92824d89a4915dadf63146fa29945581);
+            
+        
+
+        circle_marker_f1f436795f81ee1e274e8f2bc325d565.bindPopup(popup_b6ceb9e40b1e00ea6025a57d311ea89b)
+        ;
+
+        
+    
+    
+            circle_marker_f1f436795f81ee1e274e8f2bc325d565.bindTooltip(
+                `<div>
+                     Kochi — Opportunity 60.9
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_381a2ed5e24956a92c53139c1e2f9884 = L.circleMarker(
+                [20.2961, 85.8245],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_c1a6fa5f6cbb0b9a55d2ba1f49353e89 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1b2f88601ec387633b4fdafdc95c7673 = $(`<div id="html_1b2f88601ec387633b4fdafdc95c7673" style="width: 100.0%; height: 100.0%;"><b>Bhubaneswar</b><br>Sales: ₹45,955<br>Demand: 60<br>Presence: 38.0<br>Market gap: 22.0<br>Opportunity score: 60.8</div>`)[0];
+                popup_c1a6fa5f6cbb0b9a55d2ba1f49353e89.setContent(html_1b2f88601ec387633b4fdafdc95c7673);
+            
+        
+
+        circle_marker_381a2ed5e24956a92c53139c1e2f9884.bindPopup(popup_c1a6fa5f6cbb0b9a55d2ba1f49353e89)
+        ;
+
+        
+    
+    
+            circle_marker_381a2ed5e24956a92c53139c1e2f9884.bindTooltip(
+                `<div>
+                     Bhubaneswar — Opportunity 60.8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d8268e4c37e87aeeb6578542c1402acd = L.circleMarker(
+                [9.9252, 78.1198],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_3fe5cc0650b9d5167fe63b3aaee58872 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_db2b8bdbec031d1e0a39044bd1eb7c9c = $(`<div id="html_db2b8bdbec031d1e0a39044bd1eb7c9c" style="width: 100.0%; height: 100.0%;"><b>Madurai</b><br>Sales: ₹46,041<br>Demand: 58<br>Presence: 35.9<br>Market gap: 22.1<br>Opportunity score: 60.4</div>`)[0];
+                popup_3fe5cc0650b9d5167fe63b3aaee58872.setContent(html_db2b8bdbec031d1e0a39044bd1eb7c9c);
+            
+        
+
+        circle_marker_d8268e4c37e87aeeb6578542c1402acd.bindPopup(popup_3fe5cc0650b9d5167fe63b3aaee58872)
+        ;
+
+        
+    
+    
+            circle_marker_d8268e4c37e87aeeb6578542c1402acd.bindTooltip(
+                `<div>
+                     Madurai — Opportunity 60.4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9cc6e5ca5b4a0e22a04f21e903bd8792 = L.circleMarker(
+                [17.6868, 83.2185],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_0cd2db4d94a1e5f3315e7e1a6fd61f84 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_df836c5d3b6cf542eaa0505bc5d3a1f3 = $(`<div id="html_df836c5d3b6cf542eaa0505bc5d3a1f3" style="width: 100.0%; height: 100.0%;"><b>Visakhapatnam</b><br>Sales: ₹43,104<br>Demand: 61<br>Presence: 41.2<br>Market gap: 19.8<br>Opportunity score: 60.1</div>`)[0];
+                popup_0cd2db4d94a1e5f3315e7e1a6fd61f84.setContent(html_df836c5d3b6cf542eaa0505bc5d3a1f3);
+            
+        
+
+        circle_marker_9cc6e5ca5b4a0e22a04f21e903bd8792.bindPopup(popup_0cd2db4d94a1e5f3315e7e1a6fd61f84)
+        ;
+
+        
+    
+    
+            circle_marker_9cc6e5ca5b4a0e22a04f21e903bd8792.bindTooltip(
+                `<div>
+                     Visakhapatnam — Opportunity 60.1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d9724be24db65d031cd1545ea68dcbe0 = L.circleMarker(
+                [11.0168, 76.9558],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_8a35bdaa25efa2aa34108a14788f520c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a3599c558ea4470820391cc060ca6870 = $(`<div id="html_a3599c558ea4470820391cc060ca6870" style="width: 100.0%; height: 100.0%;"><b>Coimbatore</b><br>Sales: ₹34,619<br>Demand: 63<br>Presence: 44.4<br>Market gap: 18.6<br>Opportunity score: 60.0</div>`)[0];
+                popup_8a35bdaa25efa2aa34108a14788f520c.setContent(html_a3599c558ea4470820391cc060ca6870);
+            
+        
+
+        circle_marker_d9724be24db65d031cd1545ea68dcbe0.bindPopup(popup_8a35bdaa25efa2aa34108a14788f520c)
+        ;
+
+        
+    
+    
+            circle_marker_d9724be24db65d031cd1545ea68dcbe0.bindTooltip(
+                `<div>
+                     Coimbatore — Opportunity 60.0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e2f0732b4045d7b3e32a678f44dfd66 = L.circleMarker(
+                [26.9124, 75.7873],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_4af94c117e59bcd4a7c6bb5a2125c87c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e67b772e2a0e016d4455d31924960152 = $(`<div id="html_e67b772e2a0e016d4455d31924960152" style="width: 100.0%; height: 100.0%;"><b>Jaipur</b><br>Sales: ₹41,429<br>Demand: 70<br>Presence: 55.0<br>Market gap: 15.0<br>Opportunity score: 60.0</div>`)[0];
+                popup_4af94c117e59bcd4a7c6bb5a2125c87c.setContent(html_e67b772e2a0e016d4455d31924960152);
+            
+        
+
+        circle_marker_0e2f0732b4045d7b3e32a678f44dfd66.bindPopup(popup_4af94c117e59bcd4a7c6bb5a2125c87c)
+        ;
+
+        
+    
+    
+            circle_marker_0e2f0732b4045d7b3e32a678f44dfd66.bindTooltip(
+                `<div>
+                     Jaipur — Opportunity 60.0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0cf09e38fa198e7c3bbcd5950f69ba5b = L.circleMarker(
+                [26.8467, 80.9462],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_b42ce8bc025cfc044236d876ee1a2532 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1114281995941741826a12b9f04301ae = $(`<div id="html_1114281995941741826a12b9f04301ae" style="width: 100.0%; height: 100.0%;"><b>Lucknow</b><br>Sales: ₹51,613<br>Demand: 74<br>Presence: 66.7<br>Market gap: 7.3<br>Opportunity score: 57.7</div>`)[0];
+                popup_b42ce8bc025cfc044236d876ee1a2532.setContent(html_1114281995941741826a12b9f04301ae);
+            
+        
+
+        circle_marker_0cf09e38fa198e7c3bbcd5950f69ba5b.bindPopup(popup_b42ce8bc025cfc044236d876ee1a2532)
+        ;
+
+        
+    
+    
+            circle_marker_0cf09e38fa198e7c3bbcd5950f69ba5b.bindTooltip(
+                `<div>
+                     Lucknow — Opportunity 57.7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_674263c7d76db129da57b6c0220b9a91 = L.circleMarker(
+                [23.0225, 72.5714],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_b69f7a8f18a210a489d2721f6c210be4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fac7f79a6f3d1b5dd019c681acd9394e = $(`<div id="html_fac7f79a6f3d1b5dd019c681acd9394e" style="width: 100.0%; height: 100.0%;"><b>Ahmedabad</b><br>Sales: ₹48,314<br>Demand: 78<br>Presence: 73.1<br>Market gap: 4.9<br>Opportunity score: 57.6</div>`)[0];
+                popup_b69f7a8f18a210a489d2721f6c210be4.setContent(html_fac7f79a6f3d1b5dd019c681acd9394e);
+            
+        
+
+        circle_marker_674263c7d76db129da57b6c0220b9a91.bindPopup(popup_b69f7a8f18a210a489d2721f6c210be4)
+        ;
+
+        
+    
+    
+            circle_marker_674263c7d76db129da57b6c0220b9a91.bindTooltip(
+                `<div>
+                     Ahmedabad — Opportunity 57.6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_596cce6a75304a48ea37462c563f8124 = L.circleMarker(
+                [18.5204, 73.8567],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_0beba1cc7ce83f565b7935b648dc2aa5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c75b04b5649572854147fb0dfc39fd27 = $(`<div id="html_c75b04b5649572854147fb0dfc39fd27" style="width: 100.0%; height: 100.0%;"><b>Pune</b><br>Sales: ₹42,199<br>Demand: 79<br>Presence: 76.3<br>Market gap: 2.7<br>Opportunity score: 56.9</div>`)[0];
+                popup_0beba1cc7ce83f565b7935b648dc2aa5.setContent(html_c75b04b5649572854147fb0dfc39fd27);
+            
+        
+
+        circle_marker_596cce6a75304a48ea37462c563f8124.bindPopup(popup_0beba1cc7ce83f565b7935b648dc2aa5)
+        ;
+
+        
+    
+    
+            circle_marker_596cce6a75304a48ea37462c563f8124.bindTooltip(
+                `<div>
+                     Pune — Opportunity 56.9
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f1873019dbe80d5315f83895c51d17bc = L.circleMarker(
+                [19.076, 72.8777],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_66769a92a1d259b208120ac03b08cd0e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_31c5f3a5acf14b6027d51ddbb7b93ea5 = $(`<div id="html_31c5f3a5acf14b6027d51ddbb7b93ea5" style="width: 100.0%; height: 100.0%;"><b>Mumbai</b><br>Sales: ₹35,729<br>Demand: 91<br>Presence: 100.0<br>Market gap: 0.0<br>Opportunity score: 54.6</div>`)[0];
+                popup_66769a92a1d259b208120ac03b08cd0e.setContent(html_31c5f3a5acf14b6027d51ddbb7b93ea5);
+            
+        
+
+        circle_marker_f1873019dbe80d5315f83895c51d17bc.bindPopup(popup_66769a92a1d259b208120ac03b08cd0e)
+        ;
+
+        
+    
+    
+            circle_marker_f1873019dbe80d5315f83895c51d17bc.bindTooltip(
+                `<div>
+                     Mumbai — Opportunity 54.6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d035aa36d9bc04fd9d7bca9e51329f94 = L.circleMarker(
+                [28.6139, 77.209],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_3abf67f8e21d187bd307c2101aed4074 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d5f7db100a7891db82e345f9f06ba2a = $(`<div id="html_2d5f7db100a7891db82e345f9f06ba2a" style="width: 100.0%; height: 100.0%;"><b>Delhi</b><br>Sales: ₹50,407<br>Demand: 90<br>Presence: 100.0<br>Market gap: 0.0<br>Opportunity score: 54.0</div>`)[0];
+                popup_3abf67f8e21d187bd307c2101aed4074.setContent(html_2d5f7db100a7891db82e345f9f06ba2a);
+            
+        
+
+        circle_marker_d035aa36d9bc04fd9d7bca9e51329f94.bindPopup(popup_3abf67f8e21d187bd307c2101aed4074)
+        ;
+
+        
+    
+    
+            circle_marker_d035aa36d9bc04fd9d7bca9e51329f94.bindTooltip(
+                `<div>
+                     Delhi — Opportunity 54.0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3bcc43ff28bf6d5a7edfafed07962e87 = L.circleMarker(
+                [12.9716, 77.5946],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_1894268530097054f186365754512168 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cc1d3f0e46c3d5b0cf60d1ab723042a9 = $(`<div id="html_cc1d3f0e46c3d5b0cf60d1ab723042a9" style="width: 100.0%; height: 100.0%;"><b>Bengaluru</b><br>Sales: ₹44,128<br>Demand: 88<br>Presence: 100.0<br>Market gap: 0.0<br>Opportunity score: 52.8</div>`)[0];
+                popup_1894268530097054f186365754512168.setContent(html_cc1d3f0e46c3d5b0cf60d1ab723042a9);
+            
+        
+
+        circle_marker_3bcc43ff28bf6d5a7edfafed07962e87.bindPopup(popup_1894268530097054f186365754512168)
+        ;
+
+        
+    
+    
+            circle_marker_3bcc43ff28bf6d5a7edfafed07962e87.bindTooltip(
+                `<div>
+                     Bengaluru — Opportunity 52.8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1f95ce22e24f05b960e5eaf9b86d8bc0 = L.circleMarker(
+                [13.0827, 80.2707],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_c7c9549f14a7f3a488e1672ddab5bfea = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_27a2ea94b78c975b8e4ed673d5a31b30 = $(`<div id="html_27a2ea94b78c975b8e4ed673d5a31b30" style="width: 100.0%; height: 100.0%;"><b>Chennai</b><br>Sales: ₹42,104<br>Demand: 82<br>Presence: 91.2<br>Market gap: 0.0<br>Opportunity score: 52.7</div>`)[0];
+                popup_c7c9549f14a7f3a488e1672ddab5bfea.setContent(html_27a2ea94b78c975b8e4ed673d5a31b30);
+            
+        
+
+        circle_marker_1f95ce22e24f05b960e5eaf9b86d8bc0.bindPopup(popup_c7c9549f14a7f3a488e1672ddab5bfea)
+        ;
+
+        
+    
+    
+            circle_marker_1f95ce22e24f05b960e5eaf9b86d8bc0.bindTooltip(
+                `<div>
+                     Chennai — Opportunity 52.7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_54e12c62cd8772093743dd4f5f78e1f4 = L.circleMarker(
+                [17.385, 78.4867],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_43fdf1dbf864c3e06e715b6984329e89 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_02a645d9284cdc6c0ffd98e5ad6ef13d = $(`<div id="html_02a645d9284cdc6c0ffd98e5ad6ef13d" style="width: 100.0%; height: 100.0%;"><b>Hyderabad</b><br>Sales: ₹45,394<br>Demand: 76<br>Presence: 83.8<br>Market gap: 0.0<br>Opportunity score: 52.1</div>`)[0];
+                popup_43fdf1dbf864c3e06e715b6984329e89.setContent(html_02a645d9284cdc6c0ffd98e5ad6ef13d);
+            
+        
+
+        circle_marker_54e12c62cd8772093743dd4f5f78e1f4.bindPopup(popup_43fdf1dbf864c3e06e715b6984329e89)
+        ;
+
+        
+    
+    
+            circle_marker_54e12c62cd8772093743dd4f5f78e1f4.bindTooltip(
+                `<div>
+                     Hyderabad — Opportunity 52.1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_337fe2ef12235eaccea86cd3b824840d = L.circleMarker(
+                [22.5726, 88.3639],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_a0329fc4e9bfe608c071258ae63feeed);
+        
+    
+        var popup_fe3ba37ccad8ea2fdaf4ab5e6b431adf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_81715f181a1401eb748a8ff7dd418915 = $(`<div id="html_81715f181a1401eb748a8ff7dd418915" style="width: 100.0%; height: 100.0%;"><b>Kolkata</b><br>Sales: ₹35,643<br>Demand: 81<br>Presence: 94.4<br>Market gap: 0.0<br>Opportunity score: 50.8</div>`)[0];
+                popup_fe3ba37ccad8ea2fdaf4ab5e6b431adf.setContent(html_81715f181a1401eb748a8ff7dd418915);
+            
+        
+
+        circle_marker_337fe2ef12235eaccea86cd3b824840d.bindPopup(popup_fe3ba37ccad8ea2fdaf4ab5e6b431adf)
+        ;
+
+        
+    
+    
+            circle_marker_337fe2ef12235eaccea86cd3b824840d.bindTooltip(
+                `<div>
+                     Kolkata — Opportunity 50.8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

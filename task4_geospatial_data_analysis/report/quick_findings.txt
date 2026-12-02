@@ -1,0 +1,9 @@
+TASK 4 — QUICK FINDINGS
+Top opportunity: Indore
+Demand index: 62
+Presence index: 37.0
+Market gap: 25.0
+Opportunity score: 62.4
+
+The interactive map is in maps/geospatial_sales_map.html.
+Dataset is synthetic for portfolio/demo use.
